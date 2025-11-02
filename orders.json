@@ -1,0 +1,3789 @@
+{
+  "ORD-251025-213310": {
+    "order_id": "ORD-251025-213310",
+    "created_at": "2025-10-25 21:33:10",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "хуйхуй",
+    "phone": "66к7к77к",
+    "items": {
+      "Waka 30.000 Vanilla": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "delivered",
+    "status_history": [
+      {
+        "at": "2025-10-25 21:33:10",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-25 21:33:19",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-25 21:33:56",
+        "status": "delivered"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251025-214300": {
+    "order_id": "ORD-251025-214300",
+    "created_at": "2025-10-25 21:43:00",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "хуйжр",
+    "phone": "6к3553",
+    "items": {
+      "Waka 30.000 Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "to_courier",
+    "status_history": [
+      {
+        "at": "2025-10-25 21:43:00",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-25 21:53:18",
+        "status": "to_courier"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251025-230211": {
+    "order_id": "ORD-251025-230211",
+    "created_at": "2025-10-25 23:02:11",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "53355",
+    "phone": "666474747",
+    "items": {
+      "Waka dm 8.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 22000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-25 23:02:11",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251025-230249": {
+    "order_id": "ORD-251025-230249",
+    "created_at": "2025-10-25 23:02:49",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "uduududud21",
+    "phone": "747473883",
+    "items": {
+      "Waka Classic Ice Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "to_courier",
+    "status_history": [
+      {
+        "at": "2025-10-25 23:02:49",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-25 23:02:56",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-25 23:03:37",
+        "status": "to_courier"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251025-232035": {
+    "order_id": "ORD-251025-232035",
+    "created_at": "2025-10-25 23:20:35",
+    "user_id": 6455567028,
+    "city": "Байконур",
+    "address": "рокллала",
+    "phone": "54533677",
+    "items": {
+      "Waka dm 8.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 22000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-25 23:20:35",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-25 23:20:44",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-012108": {
+    "order_id": "ORD-251026-012108",
+    "created_at": "2025-10-26 01:21:08",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "длпдпщпщп",
+    "phone": "5448855",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-26 01:21:08",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 01:21:18",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-26 01:22:12",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-012626": {
+    "order_id": "ORD-251026-012626",
+    "created_at": "2025-10-26 01:26:26",
+    "user_id": 6455567028,
+    "city": "Алматы",
+    "address": "9адада",
+    "phone": "48698864565",
+    "items": {
+      "Waka 30.000 Grape": 1,
+      "LYFT Mint Strong": 1
+    },
+    "total_qty": 2,
+    "total_sum": 19500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 01:26:26",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 01:26:35",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-031325": {
+    "order_id": "ORD-251026-031325",
+    "created_at": "2025-10-26 03:13:25",
+    "user_id": 6255415989,
+    "city": "Алматы",
+    "address": "ул амбека 23",
+    "phone": "13045073985",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 03:13:25",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-031356": {
+    "order_id": "ORD-251026-031356",
+    "created_at": "2025-10-26 03:13:56",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "хуй пидорасова",
+    "phone": "48698864565",
+    "items": {
+      "Waka Classic Ice Grape": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 03:13:56",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 03:14:06",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-043928": {
+    "order_id": "ORD-251026-043928",
+    "created_at": "2025-10-26 04:39:28",
+    "user_id": 7640791671,
+    "city": "Пидорасова",
+    "address": "Пидармотьево",
+    "phone": "66645439242",
+    "items": {
+      "LYFT Mint Strong": 2,
+      "LYFT Mint Medium": 1
+    },
+    "total_qty": 3,
+    "total_sum": 7200,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:39:28",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 04:39:39",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-044052": {
+    "order_id": "ORD-251026-044052",
+    "created_at": "2025-10-26 04:40:52",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "ghgfhfgh",
+    "phone": "45252452",
+    "items": {
+      "Waka Classic Ice Mango": 1,
+      "LYFT Mint Strong": 1
+    },
+    "total_qty": 2,
+    "total_sum": 14500,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:40:52",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-044939": {
+    "order_id": "ORD-251026-044939",
+    "created_at": "2025-10-26 04:49:39",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "hdhdud",
+    "phone": "66645439242",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:49:39",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 04:49:48",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-045407": {
+    "order_id": "ORD-251026-045407",
+    "created_at": "2025-10-26 04:54:07",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "hfhjfjfjf",
+    "phone": "737277822",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:54:07",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-045520": {
+    "order_id": "ORD-251026-045520",
+    "created_at": "2025-10-26 04:55:20",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "hdhdudhdd",
+    "phone": "388337377373",
+    "items": {
+      "Elfbar 10.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 15000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:55:20",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-045806": {
+    "order_id": "ORD-251026-045806",
+    "created_at": "2025-10-26 04:58:06",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "jcjfjfjfjf",
+    "phone": "73838378383",
+    "items": {
+      "Waka 30.000 Grape": 1,
+      "Waka Classic Ice Grape": 1
+    },
+    "total_qty": 2,
+    "total_sum": 29000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:58:06",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-045935": {
+    "order_id": "ORD-251026-045935",
+    "created_at": "2025-10-26 04:59:35",
+    "user_id": 6455567028,
+    "city": "риддер",
+    "address": "55544456",
+    "phone": "665545566",
+    "items": {
+      "Waka 30.000 Mango": 1,
+      "Waka 3.000 Mango": 1
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 04:59:35",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-050436": {
+    "order_id": "ORD-251026-050436",
+    "created_at": "2025-10-26 05:04:36",
+    "user_id": 6455567028,
+    "city": "Шымкент",
+    "address": "хуйхуйхуй",
+    "phone": "48698864565",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:04:36",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-051038": {
+    "order_id": "ORD-251026-051038",
+    "created_at": "2025-10-26 05:10:38",
+    "user_id": 6455567028,
+    "city": "Алматы",
+    "address": "jcjjfjfjf",
+    "phone": "6377773",
+    "items": {
+      "Waka Classic Ice Grape": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:10:38",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-052037": {
+    "order_id": "ORD-251026-052037",
+    "created_at": "2025-10-26 05:20:37",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "nfjfjfjf",
+    "phone": "848838399393",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:20:37",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 05:20:50",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-052514": {
+    "order_id": "ORD-251026-052514",
+    "created_at": "2025-10-26 05:25:14",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "vgghh",
+    "phone": "8288292",
+    "items": {
+      "Waka 30.000 Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:25:14",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-052615": {
+    "order_id": "ORD-251026-052615",
+    "created_at": "2025-10-26 05:26:15",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "hdhhdud",
+    "phone": "8281818138",
+    "items": {
+      "Waka Classic Ice Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:26:15",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 05:27:45",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-053017": {
+    "order_id": "ORD-251026-053017",
+    "created_at": "2025-10-26 05:30:17",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "hdhudhd",
+    "phone": "72828181",
+    "items": {
+      "Waka 30.000 Grape": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:30:17",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-053746": {
+    "order_id": "ORD-251026-053746",
+    "created_at": "2025-10-26 05:37:46",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "yeyueuueue",
+    "phone": "73727262",
+    "items": {
+      "Elfbar Banana Pie": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12500,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:37:46",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-054103": {
+    "order_id": "ORD-251026-054103",
+    "created_at": "2025-10-26 05:41:03",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "uhrudd",
+    "phone": "7337272",
+    "items": {
+      "Waka Classic Ice Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:41:03",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-054358": {
+    "order_id": "ORD-251026-054358",
+    "created_at": "2025-10-26 05:43:58",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "hdjdudd",
+    "phone": "7388282881",
+    "items": {
+      "Waka 30.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:43:58",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-054818": {
+    "order_id": "ORD-251026-054818",
+    "created_at": "2025-10-26 05:48:18",
+    "user_id": 6455567028,
+    "city": "Риддер",
+    "address": "вогааггаа",
+    "phone": "48698864565",
+    "items": {
+      "Siberia Blue Mint": 2
+    },
+    "total_qty": 2,
+    "total_sum": 6200,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:48:18",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-055052": {
+    "order_id": "ORD-251026-055052",
+    "created_at": "2025-10-26 05:50:52",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "лаоалла",
+    "phone": "48698864565",
+    "items": {
+      "Waka 30.000 Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 17000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:50:52",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-055205": {
+    "order_id": "ORD-251026-055205",
+    "created_at": "2025-10-26 05:52:05",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "оаогашаша",
+    "phone": "48698864565",
+    "items": {
+      "Elfbar Ice Berry": 1
+    },
+    "total_qty": 1,
+    "total_sum": 13000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:52:05",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-055431": {
+    "order_id": "ORD-251026-055431",
+    "created_at": "2025-10-26 05:54:31",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "осовлв",
+    "phone": "48698864565",
+    "items": {
+      "Waka Classic Ice Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:54:31",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-055753": {
+    "order_id": "ORD-251026-055753",
+    "created_at": "2025-10-26 05:57:53",
+    "user_id": 6455567028,
+    "city": "Шымкент",
+    "address": "лаллвлч",
+    "phone": "838383",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:57:53",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-055923": {
+    "order_id": "ORD-251026-055923",
+    "created_at": "2025-10-26 05:59:23",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "лвлашч",
+    "phone": "6277272772",
+    "items": {
+      "LYFT Mint Strong": 1,
+      "LYFT Mint Medium": 1
+    },
+    "total_qty": 2,
+    "total_sum": 4700,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-26 05:59:23",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251026-172359": {
+    "order_id": "ORD-251026-172359",
+    "created_at": "2025-10-26 17:23:59",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "жункот",
+    "phone": "48698864565",
+    "items": {
+      "Elfbar Vanilla Custard": 1,
+      "Elfbar Banana Pie": 1
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-26 17:23:59",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-26 17:24:07",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-041204": {
+    "order_id": "ORD-251027-041204",
+    "created_at": "2025-10-27 04:12:04",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "членососова 3134",
+    "phone": "852346123",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 04:12:04",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 04:12:17",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 04:12:26",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-041243": {
+    "order_id": "ORD-251027-041243",
+    "created_at": "2025-10-27 04:12:43",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "членососова 3134",
+    "phone": "852346123",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 04:12:43",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 04:12:49",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-041915": {
+    "order_id": "ORD-251027-041915",
+    "created_at": "2025-10-27 04:19:15",
+    "user_id": null,
+    "sid": null,
+    "city": "хуйхуй",
+    "address": "павпвамва",
+    "phone": "534534543",
+    "items": {
+      "Elfbar 10.000": 1,
+      "Elfbar 5.000": 1
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 04:19:15",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 04:19:22",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-051132": {
+    "order_id": "ORD-251027-051132",
+    "created_at": "2025-10-27 05:11:32",
+    "user_id": null,
+    "sid": null,
+    "city": "Шымкент",
+    "address": "вапавпав",
+    "phone": "53634",
+    "items": {
+      "Elfbar 5.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 10000,
+    "status": "to_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 05:11:32",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 05:11:43",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 05:12:01",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 05:12:04",
+        "status": "packing"
+      },
+      {
+        "at": "2025-10-27 05:12:06",
+        "status": "to_courier"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-060829": {
+    "order_id": "ORD-251027-060829",
+    "created_at": "2025-10-27 06:08:29",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "gfgfgf",
+    "phone": "5365654",
+    "items": {
+      "Waka dm 8.000": 1,
+      "Siberia -80°": 1
+    },
+    "total_qty": 2,
+    "total_sum": 14000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 06:08:29",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 06:10:08",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 06:20:52",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-062201": {
+    "order_id": "ORD-251027-062201",
+    "created_at": "2025-10-27 06:22:01",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапвмва",
+    "phone": "+5635452",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 06:22:01",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 06:22:08",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 06:22:47",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-072222": {
+    "order_id": "ORD-251027-072222",
+    "created_at": "2025-10-27 07:22:22",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапав",
+    "phone": "43534",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 0,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:22:22",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-072241": {
+    "order_id": "ORD-251027-072241",
+    "created_at": "2025-10-27 07:22:41",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапав",
+    "phone": "43534",
+    "items": {
+      "Elfbar Banana Pie": 2
+    },
+    "total_qty": 2,
+    "total_sum": 0,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:22:41",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 07:22:48",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-072538": {
+    "order_id": "ORD-251027-072538",
+    "created_at": "2025-10-27 07:25:38",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапав",
+    "phone": "43534",
+    "items": {
+      "Elfbar Banana Pie": 2
+    },
+    "total_qty": 2,
+    "total_sum": 0,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:25:38",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 07:25:52",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-072753": {
+    "order_id": "ORD-251027-072753",
+    "created_at": "2025-10-27 07:27:53",
+    "user_id": null,
+    "sid": null,
+    "city": "dgdfg",
+    "address": "gdfgdf",
+    "phone": "43543",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 0,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:27:53",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 07:27:59",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-073912": {
+    "order_id": "ORD-251027-073912",
+    "created_at": "2025-10-27 07:39:12",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапавп",
+    "phone": "43534",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 0,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:39:12",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 07:39:17",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-074124": {
+    "order_id": "ORD-251027-074124",
+    "created_at": "2025-10-27 07:41:24",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапавп",
+    "phone": "43534",
+    "items": {
+      "LYFT Berry": 1
+    },
+    "total_qty": 1,
+    "total_sum": 0,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:41:24",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-074219": {
+    "order_id": "ORD-251027-074219",
+    "created_at": "2025-10-27 07:42:19",
+    "user_id": null,
+    "sid": null,
+    "city": "Риддер",
+    "address": "пвапавп",
+    "phone": "43534",
+    "items": {
+      "LYFT Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 0,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:42:19",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-074935": {
+    "order_id": "ORD-251027-074935",
+    "created_at": "2025-10-27 07:49:35",
+    "user_id": null,
+    "sid": null,
+    "city": "Астана",
+    "address": "пвапва",
+    "phone": "53345",
+    "items": {
+      "Elfbar 5.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 10000,
+    "status": "to_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 07:49:35",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 07:49:42",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 07:52:38",
+        "status": "with_courier"
+      },
+      {
+        "at": "2025-10-27 07:52:47",
+        "status": "to_courier"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-080902": {
+    "order_id": "ORD-251027-080902",
+    "created_at": "2025-10-27 08:09:02",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "fgfdgfd",
+    "phone": "4252423",
+    "items": {
+      "Waka Classic Ice Mango": 2
+    },
+    "total_qty": 2,
+    "total_sum": 24000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:09:02",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:09:11",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-081014": {
+    "order_id": "ORD-251027-081014",
+    "created_at": "2025-10-27 08:10:14",
+    "user_id": null,
+    "sid": null,
+    "city": "хуйхуй",
+    "address": "вапвап",
+    "phone": "35345",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:10:14",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:10:19",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-081210": {
+    "order_id": "ORD-251027-081210",
+    "created_at": "2025-10-27 08:12:10",
+    "user_id": null,
+    "sid": null,
+    "city": "Астана",
+    "address": "вапвап",
+    "phone": "35345",
+    "items": {
+      "Elfbar Ice Peach": 1
+    },
+    "total_qty": 1,
+    "total_sum": 13000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:12:10",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:12:16",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-083147": {
+    "order_id": "ORD-251027-083147",
+    "created_at": "2025-10-27 08:31:47",
+    "user_id": null,
+    "sid": null,
+    "city": "астана",
+    "address": "ыаывмыва",
+    "phone": "4523423",
+    "items": {
+      "Elfbar 10.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 30000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:31:47",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:31:52",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-083619": {
+    "order_id": "ORD-251027-083619",
+    "created_at": "2025-10-27 08:36:19",
+    "user_id": null,
+    "sid": null,
+    "city": "астана",
+    "address": "ыаывмыва",
+    "phone": "4523423",
+    "items": {
+      "Elfbar 10.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 30000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:36:19",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:36:23",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-085401": {
+    "order_id": "ORD-251027-085401",
+    "created_at": "2025-10-27 08:54:01",
+    "user_id": null,
+    "sid": null,
+    "city": "fdfgdf",
+    "address": "dfgdfgdf",
+    "phone": "3223",
+    "items": {
+      "Elfbar Banana Pie": 2
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:54:01",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 08:54:05",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-085956": {
+    "order_id": "ORD-251027-085956",
+    "created_at": "2025-10-27 08:59:56",
+    "user_id": null,
+    "sid": null,
+    "city": "tret",
+    "address": "gdfgfd",
+    "phone": "34534",
+    "items": {
+      "Elfbar Vanilla Custard": 2
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 08:59:56",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 09:00:00",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 09:00:39",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-103948": {
+    "order_id": "ORD-251027-103948",
+    "created_at": "2025-10-27 10:39:48",
+    "user_id": null,
+    "sid": null,
+    "city": "dgfd",
+    "address": "fdgdfvdf",
+    "phone": "243234",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 10:39:48",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 10:39:54",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-104529": {
+    "order_id": "ORD-251027-104529",
+    "created_at": "2025-10-27 10:45:29",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "fdgfdgfd",
+    "phone": "66645439242",
+    "items": {
+      "LYFT Mint Strong": 3
+    },
+    "total_qty": 3,
+    "total_sum": 7500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 10:45:29",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 10:45:35",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-104823": {
+    "order_id": "ORD-251027-104823",
+    "created_at": "2025-10-27 10:48:23",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "fdsgdf",
+    "address": "dgfgdfvdf",
+    "phone": "324234",
+    "items": {
+      "Waka Watermelon": 1,
+      "LYFT Mint Medium": 1
+    },
+    "total_qty": 2,
+    "total_sum": 13700,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 10:48:23",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 10:48:28",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-105255": {
+    "order_id": "ORD-251027-105255",
+    "created_at": "2025-10-27 10:52:55",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "Алматы",
+    "address": "хуйжамшук 31",
+    "phone": "77635436",
+    "items": {
+      "Elfbar Ice Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 26000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 10:52:55",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 10:53:01",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-105914": {
+    "order_id": "ORD-251027-105914",
+    "created_at": "2025-10-27 10:59:14",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "dfgfdgdf",
+    "address": "fgdfg1341",
+    "phone": "2534545",
+    "items": {
+      "Elfbar Ice Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 26000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 10:59:14",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 10:59:21",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 11:04:34",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-113045": {
+    "order_id": "ORD-251027-113045",
+    "created_at": "2025-10-27 11:30:45",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "34543543",
+    "phone": "34534534",
+    "items": {
+      "Waka Classic Ice Mango": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:30:45",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-113631": {
+    "order_id": "ORD-251027-113631",
+    "created_at": "2025-10-27 11:36:31",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "rdgdgffg",
+    "address": "gdfgdf2",
+    "phone": "435345",
+    "items": {
+      "LYFT Citrus": 2
+    },
+    "total_qty": 2,
+    "total_sum": 4600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:36:31",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-113714": {
+    "order_id": "ORD-251027-113714",
+    "created_at": "2025-10-27 11:37:14",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "rdgdgffg",
+    "address": "gdfgdf2",
+    "phone": "435345",
+    "items": {
+      "LYFT Citrus": 2
+    },
+    "total_qty": 2,
+    "total_sum": 4600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:37:14",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-113743": {
+    "order_id": "ORD-251027-113743",
+    "created_at": "2025-10-27 11:37:43",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "rdgdgffg",
+    "address": "gdfgdf2",
+    "phone": "435345",
+    "items": {
+      "LYFT Citrus": 2
+    },
+    "total_qty": 2,
+    "total_sum": 4600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:37:43",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-114724": {
+    "order_id": "ORD-251027-114724",
+    "created_at": "2025-10-27 11:47:24",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "hgfhfg",
+    "address": "dfgdfgdf",
+    "phone": "53453453",
+    "items": {
+      "Waka 40.000 Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:47:24",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-114825": {
+    "order_id": "ORD-251027-114825",
+    "created_at": "2025-10-27 11:48:25",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "dfgdfvfdgdf",
+    "address": "hgfjhg",
+    "phone": "36434634",
+    "items": {
+      "Waka 40.000 Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:48:25",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-114906": {
+    "order_id": "ORD-251027-114906",
+    "created_at": "2025-10-27 11:49:06",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "жопахуйка",
+    "address": "рапрп341",
+    "phone": "75646",
+    "items": {
+      "Waka 3.000 Mango": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:49:06",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-114935": {
+    "order_id": "ORD-251027-114935",
+    "created_at": "2025-10-27 11:49:35",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "жопахуйка",
+    "address": "рапрп341",
+    "phone": "75646",
+    "items": {
+      "Waka 3.000 Mango": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:49:35",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-115557": {
+    "order_id": "ORD-251027-115557",
+    "created_at": "2025-10-27 11:55:57",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "fdgdfgdfg",
+    "address": "sdgdgrgfd",
+    "phone": "324234",
+    "items": {
+      "Elfbar Vanilla Custard": 2
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 11:55:57",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 11:56:04",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-121107": {
+    "order_id": "ORD-251027-121107",
+    "created_at": "2025-10-27 12:11:07",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "hgfhfgh",
+    "address": "gdfgfdgfd",
+    "phone": "54645",
+    "items": {
+      "LYFT Berry": 2
+    },
+    "total_qty": 2,
+    "total_sum": 4600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 12:11:07",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-122945": {
+    "order_id": "ORD-251027-122945",
+    "created_at": "2025-10-27 12:29:45",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "fdgdfgdf",
+    "address": "fdgdfvfdvdfg",
+    "phone": "2423423",
+    "items": {
+      "Waka 10.000 Vanilla": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 12:29:45",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-122958": {
+    "order_id": "ORD-251027-122958",
+    "created_at": "2025-10-27 12:29:58",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "fdgdfgdf",
+    "address": "fdgdfvfdvdfg",
+    "phone": "2423423",
+    "items": {
+      "Waka 30.000 Vanilla": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 12:29:58",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 12:30:06",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-192736": {
+    "order_id": "ORD-251027-192736",
+    "created_at": "2025-10-27 19:27:36",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "rgtferter",
+    "address": "gfdsfsfsd",
+    "phone": "23423423",
+    "items": {
+      "Waka 6.000 Grape": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 19:27:36",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 19:27:47",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 19:28:41",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-194055": {
+    "order_id": "ORD-251027-194055",
+    "created_at": "2025-10-27 19:40:55",
+    "user_id": 6455567028,
+    "city": "Астана",
+    "address": "пшоппп",
+    "phone": "48698864565",
+    "items": {
+      "Elfbar Vanilla Custard": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12500,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 19:40:55",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-194232": {
+    "order_id": "ORD-251027-194232",
+    "created_at": "2025-10-27 19:42:32",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "3242342",
+    "phone": "32432423423",
+    "items": {
+      "LYFT Mint Strong": 2
+    },
+    "total_qty": 2,
+    "total_sum": 5000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 19:42:32",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 19:42:53",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-194352": {
+    "order_id": "ORD-251027-194352",
+    "created_at": "2025-10-27 19:43:52",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "fdgfdgdf3",
+    "phone": "32131231254",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 19:43:52",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 19:44:01",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-195849": {
+    "order_id": "ORD-251027-195849",
+    "created_at": "2025-10-27 19:58:49",
+    "user_id": 7640791671,
+    "city": "Шымкент",
+    "address": "fgdfg3141fs",
+    "phone": "34543524",
+    "items": {
+      "Elfbar Vanilla Custard": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 19:58:49",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 19:58:54",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-200642": {
+    "order_id": "ORD-251027-200642",
+    "created_at": "2025-10-27 20:06:42",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "хуйписька",
+    "address": "вапвапаввп",
+    "phone": "543534",
+    "items": {
+      "Waka 30.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "delivered",
+    "status_history": [
+      {
+        "at": "2025-10-27 20:06:42",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 20:06:50",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-27 20:08:28",
+        "status": "delivered"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-201551": {
+    "order_id": "ORD-251027-201551",
+    "created_at": "2025-10-27 20:15:51",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "каракотакулы 424",
+    "phone": "435435342",
+    "items": {
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 20:15:51",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 20:15:58",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-201952": {
+    "order_id": "ORD-251027-201952",
+    "created_at": "2025-10-27 20:19:52",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "2542gdfgdf",
+    "phone": "3521413413",
+    "items": {
+      "Siberia -80°": 2
+    },
+    "total_qty": 2,
+    "total_sum": 6000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 20:19:52",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-202032": {
+    "order_id": "ORD-251027-202032",
+    "created_at": "2025-10-27 20:20:32",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "Жанкотакович",
+    "address": "вапвапаввп",
+    "phone": "543534",
+    "items": {
+      "Waka 30.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 20:20:32",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 20:20:41",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-204731": {
+    "order_id": "ORD-251027-204731",
+    "created_at": "2025-10-27 20:47:31",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "ЧИМКОНТ",
+    "address": "2345242ПВАПВА",
+    "phone": "324234",
+    "items": {
+      "LYFT Lime": 2
+    },
+    "total_qty": 2,
+    "total_sum": 4600,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-27 20:47:31",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 20:47:36",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251027-210035": {
+    "order_id": "ORD-251027-210035",
+    "created_at": "2025-10-27 21:00:35",
+    "user_id": 6255415989,
+    "city": "Шымкент",
+    "address": "котакмагамбетова 81",
+    "phone": "13045073985",
+    "items": {
+      "Waka 30.000 Mango": 1,
+      "Waka 30.000 Vanilla": 1,
+      "Waka 30.000 Grape": 1
+    },
+    "total_qty": 3,
+    "total_sum": 51000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-27 21:00:35",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": []
+  },
+  "ORD-251027-210906": {
+    "order_id": "ORD-251027-210906",
+    "created_at": "2025-10-27 21:09:06",
+    "user_id": 6255415989,
+    "city": "Алматы",
+    "address": "Акежанская Улица Хакимовский проспект 88 дом 88 квартира",
+    "phone": "87063213456",
+    "items": {
+      "Waka Watermelon": 1
+    },
+    "total_qty": 1,
+    "total_sum": 11500,
+    "status": "to_courier",
+    "status_history": [
+      {
+        "at": "2025-10-27 21:09:06",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-27 21:12:46",
+        "status": "to_courier"
+      }
+    ],
+    "archived_for": []
+  },
+  "ORD-251028-011959": {
+    "order_id": "ORD-251028-011959",
+    "created_at": "2025-10-28 01:19:59",
+    "user_id": 7640791671,
+    "city": "Шымконт",
+    "address": "авапвапыв",
+    "phone": "66645439242",
+    "items": {
+      "LYFT Mint Strong": 2
+    },
+    "total_qty": 2,
+    "total_sum": 5000,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-28 01:19:59",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 01:20:31",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-28 01:20:49",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251028-012514": {
+    "order_id": "ORD-251028-012514",
+    "created_at": "2025-10-28 01:25:14",
+    "user_id": 6455567028,
+    "city": "jfjjfjdi",
+    "address": "ufuff73",
+    "phone": "48698864565",
+    "items": {
+      "Waka Classic Ice Grape": 2
+    },
+    "total_qty": 2,
+    "total_sum": 24000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-28 01:25:14",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 01:25:33",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6455567028
+    ],
+    "archived_for_sids": [
+      "SID-1761575977-b6fe25"
+    ]
+  },
+  "ORD-251028-014431": {
+    "order_id": "ORD-251028-014431",
+    "created_at": "2025-10-28 01:44:31",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "dfgdf",
+    "address": "sdfsdfsd",
+    "phone": "3534",
+    "items": {
+      "Elfbar 5.000": 2
+    },
+    "total_qty": 2,
+    "total_sum": 20000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-28 01:44:31",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d",
+      "SID-1761575243-5453ac"
+    ]
+  },
+  "ORD-251028-043852": {
+    "order_id": "ORD-251028-043852",
+    "created_at": "2025-10-28 04:38:52",
+    "user_id": 7640791671,
+    "sid": "SID-1761575243-5453ac",
+    "city": "павпва",
+    "address": "пквпвапав",
+    "phone": "45235243",
+    "items": {
+      "LYFT Mint Strong": 1,
+      "Waka dm 8.000": 1
+    },
+    "total_qty": 2,
+    "total_sum": 13500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-28 04:38:52",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 04:38:58",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-203740": {
+    "order_id": "ORD-251028-203740",
+    "created_at": "2025-10-28 20:37:40",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "Залупкино",
+    "address": "ываываыввма",
+    "phone": "5462423",
+    "items": {
+      "Waka 3.000 Mango": 1,
+      "Waka 30.000 Mango": 1
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-28 20:37:40",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-204355": {
+    "order_id": "ORD-251028-204355",
+    "created_at": "2025-10-28 20:43:55",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "Жопки-залупкино",
+    "address": "Жункот котак 124, 51",
+    "phone": "+77541242354",
+    "items": {
+      "Waka 30.000": 1,
+      "LYFT Mint Strong": 1
+    },
+    "total_qty": 2,
+    "total_sum": 19500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-28 20:43:55",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 20:45:03",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-204653": {
+    "order_id": "ORD-251028-204653",
+    "created_at": "2025-10-28 20:46:53",
+    "user_id": 7640791671,
+    "city": "Астана",
+    "address": "fdsfds",
+    "phone": "66645439242",
+    "items": {
+      "LYFT Mint Strong": 1,
+      "Waka dm 8.000": 1,
+      "Waka 30.000 Vanilla": 1
+    },
+    "total_qty": 3,
+    "total_sum": 30500,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-28 20:46:53",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-205049": {
+    "order_id": "ORD-251028-205049",
+    "created_at": "2025-10-28 20:50:49",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "ЖОПАКИНО",
+    "address": "ЫВАВЫАВЫА12",
+    "phone": "43543512",
+    "items": {
+      "Siberia -80°": 2
+    },
+    "total_qty": 2,
+    "total_sum": 6000,
+    "status": "packing",
+    "status_history": [
+      {
+        "at": "2025-10-28 20:50:49",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 20:50:57",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-28 20:51:20",
+        "status": "packing"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-205158": {
+    "order_id": "ORD-251028-205158",
+    "created_at": "2025-10-28 20:51:58",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "ЖОПАКИНО",
+    "address": "ЫВАВЫАВЫА12",
+    "phone": "43543512",
+    "items": {
+      "Waka 6.000 Grape": 1,
+      "Waka 10.000 Vanilla": 1
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "cancelled",
+    "status_history": [
+      {
+        "at": "2025-10-28 20:51:58",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 20:52:03",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-28 20:52:14",
+        "status": "cancelled"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251028-210756": {
+    "order_id": "ORD-251028-210756",
+    "created_at": "2025-10-28 21:07:56",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "Алматы",
+    "address": "ываываыва",
+    "phone": "23423423",
+    "items": {
+      "Elfbar Vanilla Custard": 1
+    },
+    "total_qty": 1,
+    "total_sum": 12500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-28 21:07:56",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-28 21:08:06",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251029-021725": {
+    "order_id": "ORD-251029-021725",
+    "created_at": "2025-10-29 02:17:25",
+    "user_id": 7640791671,
+    "city": "sfdsdfsdf",
+    "address": "345435345",
+    "phone": "543514312",
+    "items": {
+      "Waka dm 8.000": 4,
+      "Waka 30.000": 2,
+      "Waka 30.000 Mango": 2,
+      "Waka 30.000 Grape": 1,
+      "Elfbar Ice Peach": 2,
+      "Elfbar Ice Berry": 1,
+      "Siberia -80°": 3
+    },
+    "total_qty": 15,
+    "total_sum": 177000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29 02:17:25",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29 02:17:36",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251029-023905": {
+    "order_id": "ORD-251029-023905",
+    "created_at": "2025-10-29 02:39:05",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "попки",
+    "address": "вапвамвамва",
+    "phone": "456542343",
+    "items": {
+      "Siberia Red Strong": 1,
+      "Siberia Blue Mint": 2
+    },
+    "total_qty": 3,
+    "total_sum": 9400,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29 02:39:05",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29 02:39:09",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251029-024251": {
+    "order_id": "ORD-251029-024251",
+    "created_at": "2025-10-29 02:42:51",
+    "user_id": 7640791671,
+    "sid": "SID-1761657764-667c0d",
+    "city": "попки",
+    "address": "вапвамвамва",
+    "phone": "456542343",
+    "items": {
+      "Waka 30.000": 2,
+      "Waka 30.000 Vanilla": 4,
+      "Waka 30.000 Grape": 3,
+      "Waka dm 8.000": 2,
+      "Elfbar Ice Peach": 3,
+      "Elfbar Ice Berry": 3,
+      "Elfbar Banana Pie": 6,
+      "Elfbar Vanilla Custard": 3,
+      "Elfbar 10.000": 2,
+      "Elfbar 5.000": 2,
+      "LYFT Lime": 4,
+      "Siberia Red Strong": 3,
+      "Siberia Red Medium": 3,
+      "Siberia -80°": 1,
+      "Siberia Blue Mint": 4,
+      "LYFT Mint Strong": 9,
+      "LYFT Citrus": 5,
+      "LYFT Berry": 5,
+      "Waka Strawberry": 4,
+      "Waka Classic Ice Mango": 3
+    },
+    "total_qty": 71,
+    "total_sum": 586200,
+    "status": "packing",
+    "status_history": [
+      {
+        "at": "2025-10-29 02:42:51",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29 02:47:32",
+        "status": "with_courier"
+      },
+      {
+        "at": "2025-10-29 02:47:42",
+        "status": "cancelled"
+      },
+      {
+        "at": "2025-10-29 02:47:50",
+        "status": "packing"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": [
+      "SID-1761657764-667c0d"
+    ]
+  },
+  "ORD-251029-164148": {
+    "order_id": "ORD-251029-164148",
+    "created_at": "2025-10-29T16:41:48",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "вапавп",
+    "address": "32423",
+    "phone": "вапав",
+    "items": {
+      "LYFT Mint Medium": 1,
+      "Waka 30.000 Vanilla": 3,
+      "Siberia -80°": 2,
+      "Elfbar Vanilla Custard": 3,
+      "Waka 3.000 Mango": 1,
+      "Siberia Red Medium": 1,
+      "Waka 30.000 Grape": 2,
+      "LYFT Citrus": 2,
+      "Waka 6.000 Grape": 4,
+      "Waka 30.000": 2,
+      "Elfbar 5.000": 3,
+      "Waka 30.000 Mango": 2
+    },
+    "total_qty": 26,
+    "total_sum": 321300,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T16:41:48",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T16:41:52",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": []
+  },
+  "ORD-251029-164526": {
+    "order_id": "ORD-251029-164526",
+    "created_at": "2025-10-29T16:45:26",
+    "user_id": 6943665497,
+    "sid": "SID-1761737741-eae02e",
+    "city": "пвапва",
+    "address": "павыпавмва",
+    "phone": "435345",
+    "items": {
+      "Waka 30.000 Mango": 2,
+      "Waka 40.000 Berry": 4,
+      "Siberia Red Strong": 2,
+      "Waka 30.000 Vanilla": 3,
+      "Waka 30.000 Grape": 4,
+      "Waka 30.000 Berry": 3,
+      "Waka Strawberry": 2,
+      "Waka 10.000 Vanilla": 2,
+      "LYFT Citrus": 2,
+      "Elfbar Vanilla Custard": 2,
+      "Elfbar Banana Pie": 1,
+      "Waka 6.000 Grape": 1
+    },
+    "total_qty": 28,
+    "total_sum": 394500,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-29T16:45:26",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T16:45:29",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-29 16:45:51",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761737741-eae02e",
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-165816": {
+    "order_id": "ORD-251029-165816",
+    "created_at": "2025-10-29T16:58:16",
+    "user_id": 6943665497,
+    "sid": "SID-1761738918-ac0e58",
+    "city": "впавпав",
+    "address": "пвапвапв",
+    "phone": "3534534",
+    "items": {
+      "Waka 10.000 Vanilla": 2
+    },
+    "total_qty": 2,
+    "total_sum": 34000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T16:58:16",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-170550": {
+    "order_id": "ORD-251029-170550",
+    "created_at": "2025-10-29T17:05:50",
+    "user_id": 6943665497,
+    "sid": "SID-1761739474-b6c794",
+    "city": "dfgfdgdfgdf",
+    "address": "xcvcx12341",
+    "phone": "345634534",
+    "items": {
+      "Elfbar Banana Pie": 2,
+      "Waka Watermelon": 3
+    },
+    "total_qty": 5,
+    "total_sum": 59500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T17:05:50",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T17:05:54",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-29T17:05:54",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-170635": {
+    "order_id": "ORD-251029-170635",
+    "created_at": "2025-10-29T17:06:35",
+    "user_id": 6943665497,
+    "sid": "SID-1761739474-b6c794",
+    "city": "dfgfdgdfgdf",
+    "address": "xcvcx12341",
+    "phone": "345634534",
+    "items": {
+      "Waka Watermelon": 2
+    },
+    "total_qty": 2,
+    "total_sum": 23000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T17:06:35",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-174112": {
+    "order_id": "ORD-251029-174112",
+    "created_at": "2025-10-29T17:41:12",
+    "user_id": 6943665497,
+    "sid": "SID-1761741658-9267fb",
+    "city": "fdsfsd",
+    "address": "sdfsdf",
+    "phone": "23423",
+    "items": {
+      "Waka Classic Ice Mango": 1,
+      "Elfbar Vanilla Custard": 1
+    },
+    "total_qty": 2,
+    "total_sum": 24500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T17:41:12",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T17:41:23",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-174359": {
+    "order_id": "ORD-251029-174359",
+    "created_at": "2025-10-29T17:43:59",
+    "user_id": 6943665497,
+    "sid": "SID-1761741658-9267fb",
+    "city": "fdsfsd",
+    "address": "sdfsdf",
+    "phone": "23423",
+    "items": {
+      "Elfbar Vanilla Custard": 2,
+      "LYFT Berry": 2
+    },
+    "total_qty": 4,
+    "total_sum": 29600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T17:43:59",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-175033": {
+    "order_id": "ORD-251029-175033",
+    "created_at": "2025-10-29T17:50:33",
+    "user_id": 6943665497,
+    "sid": "SID-1761742225-412deb",
+    "city": "gfgdf",
+    "address": "gdfgfdgfd",
+    "phone": "4534543",
+    "items": {
+      "Waka Strawberry": 3
+    },
+    "total_qty": 3,
+    "total_sum": 34500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T17:50:33",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T17:50:49",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-191436": {
+    "order_id": "ORD-251029-191436",
+    "created_at": "2025-10-29T19:14:36",
+    "user_id": 6943665497,
+    "sid": "SID-1761747152-ca8d3b",
+    "city": "чипачупс",
+    "address": "пргорппр",
+    "phone": "6655556",
+    "items": {
+      "Waka 30.000 Mango": 2,
+      "Siberia -80°": 1
+    },
+    "total_qty": 3,
+    "total_sum": 37000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T19:14:36",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761747152-ca8d3b",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-192623": {
+    "order_id": "ORD-251029-192623",
+    "created_at": "2025-10-29T19:26:23",
+    "user_id": 6943665497,
+    "sid": "SID-1761747862-6a3f93",
+    "city": "авыавы",
+    "address": "1314234",
+    "phone": "254245",
+    "items": {
+      "Waka 10.000 Vanilla": 2,
+      "LYFT Blackcurrant": 2
+    },
+    "total_qty": 4,
+    "total_sum": 38600,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T19:26:23",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-201818": {
+    "order_id": "ORD-251029-201818",
+    "created_at": "2025-10-29T20:18:18",
+    "user_id": 6943665497,
+    "sid": "SID-1761750868-4730c8",
+    "city": "gdfgdfg",
+    "address": "gfdsgdfsd",
+    "phone": "5654654",
+    "items": {
+      "LYFT Lime": 2,
+      "Waka 40.000 Berry": 2
+    },
+    "total_qty": 4,
+    "total_sum": 38600,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T20:18:18",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T20:18:24",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-202806": {
+    "order_id": "ORD-251029-202806",
+    "created_at": "2025-10-29T20:28:06",
+    "user_id": 6943665497,
+    "sid": "SID-1761751677-cc4861",
+    "city": "fgdfg",
+    "address": "dfgdfgdfg",
+    "phone": "435354",
+    "items": {
+      "Elfbar Banana Pie": 2
+    },
+    "total_qty": 2,
+    "total_sum": 25000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T20:28:06",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-202926": {
+    "order_id": "ORD-251029-202926",
+    "created_at": "2025-10-29T20:29:26",
+    "user_id": 6943665497,
+    "sid": "SID-1761751756-578642",
+    "city": "dfgfdgfdgf",
+    "address": "hfghfghgf",
+    "phone": "36534534",
+    "items": {
+      "LYFT Blackcurrant": 3
+    },
+    "total_qty": 3,
+    "total_sum": 6900,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T20:29:26",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-203002": {
+    "order_id": "ORD-251029-203002",
+    "created_at": "2025-10-29T20:30:02",
+    "user_id": 6943665497,
+    "sid": "SID-1761751793-67e023",
+    "city": "впавпав",
+    "address": "пвапвапв",
+    "phone": "3534534",
+    "items": {
+      "Waka 30.000 Berry": 4
+    },
+    "total_qty": 4,
+    "total_sum": 68000,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-29T20:30:02",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251029-203138": {
+    "order_id": "ORD-251029-203138",
+    "created_at": "2025-10-29T20:31:38",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "hgfhgfhfg",
+    "address": "dfgdfgdfg",
+    "phone": "4353453",
+    "items": {
+      "Siberia Red Medium": 3
+    },
+    "total_qty": 3,
+    "total_sum": 9000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-29T20:31:38",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T20:31:43",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      7640791671
+    ],
+    "archived_for_sids": []
+  },
+  "ORD-251029-211706": {
+    "order_id": "ORD-251029-211706",
+    "created_at": "2025-10-29T21:17:06",
+    "user_id": 6943665497,
+    "sid": "SID-1761752129-d8fae0",
+    "city": "Котакпаева",
+    "address": "пиписькино 21",
+    "phone": "+77677667676",
+    "items": {
+      "Elfbar Banana Pie": 1,
+      "Elfbar Ice Berry": 3
+    },
+    "total_qty": 4,
+    "total_sum": 51500,
+    "status": "packing",
+    "status_history": [
+      {
+        "at": "2025-10-29T21:17:06",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-29T21:17:14",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-29 21:17:40",
+        "status": "packing"
+      },
+      {
+        "at": "2025-10-29 21:17:46",
+        "status": "cancelled"
+      },
+      {
+        "at": "2025-10-29 21:17:49",
+        "status": "delivered"
+      },
+      {
+        "at": "2025-10-29 21:17:53",
+        "status": "with_courier"
+      },
+      {
+        "at": "2025-10-29 21:17:56",
+        "status": "to_courier"
+      },
+      {
+        "at": "2025-10-29 21:17:59",
+        "status": "packing"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761752129-d8fae0",
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251031-073047": {
+    "order_id": "ORD-251031-073047",
+    "created_at": "2025-10-31T07:30:47",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "gfhf",
+    "address": "hfghfghgf",
+    "phone": "546456",
+    "items": {
+      "Pablo Ледяной шторм": 2
+    },
+    "total_qty": 2,
+    "total_sum": 10400,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31T07:30:47",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T07:30:57",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": []
+  },
+  "ORD-251031-074456": {
+    "order_id": "ORD-251031-074456",
+    "created_at": "2025-10-31T07:44:56",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "fghfg",
+    "address": "hhfghfghgf",
+    "phone": "45645645",
+    "items": {
+      "Killa Холодная мята": 2,
+      "Killa Черника": 1
+    },
+    "total_qty": 3,
+    "total_sum": 12200,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31T07:44:56",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T07:45:04",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": []
+  },
+  "ORD-251031-080709": {
+    "order_id": "ORD-251031-080709",
+    "created_at": "2025-10-31T08:07:09",
+    "user_id": 7640791671,
+    "sid": null,
+    "city": "рпарпа",
+    "address": "пвапвавпва",
+    "phone": "5645645",
+    "items": {
+      "LYFT Ледяная свежесть": 1,
+      "LYFT Ягодный холод": 1
+    },
+    "total_qty": 2,
+    "total_sum": 9500,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31T08:07:09",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T08:07:19",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": []
+  },
+  "ORD-251031-085023": {
+    "order_id": "ORD-251031-085023",
+    "created_at": "2025-10-31 08:50:23",
+    "user_id": 6455567028,
+    "city": "Риддер",
+    "address": "пидорасова 10",
+    "phone": "48698864565",
+    "items": {
+      "WAKA SoPro 30000 Ванильный крем": 1,
+      "Pablo Мята ультра": 1,
+      "Pablo Черная смородина": 1,
+      "Pablo Манго": 1,
+      "Pablo Ледяной шторм": 1,
+      "Iceberg Полярная мята": 1,
+      "Iceberg Арктический лёд": 1,
+      "Iceberg Виноград лёд": 1,
+      "Iceberg Клубника лёд": 1
+    },
+    "total_qty": 9,
+    "total_sum": 57500,
+    "status": "delivered",
+    "status_history": [
+      {
+        "at": "2025-10-31 08:50:23",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31 08:50:33",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-31 08:52:23",
+        "status": "delivered"
+      }
+    ],
+    "archived_for": []
+  },
+  "ORD-251031-093324": {
+    "order_id": "ORD-251031-093324",
+    "created_at": "2025-10-31T09:33:24",
+    "user_id": null,
+    "sid": "SID-1761885182-b9f9d6",
+    "city": "bhgfhgf",
+    "address": "gdfgdfg",
+    "phone": "34534",
+    "items": {
+      "ELFBAR BC10000 Виноград": 1,
+      "ELFBAR BC10000 Клубничный лёд": 2
+    },
+    "total_qty": 3,
+    "total_sum": 27200,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31T09:33:24",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T09:33:36",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761885182-b9f9d6"
+    ]
+  },
+  "ORD-251031-093828": {
+    "order_id": "ORD-251031-093828",
+    "created_at": "2025-10-31 09:38:28",
+    "user_id": 6943665497,
+    "city": "Астана",
+    "address": "dgfddgfd",
+    "phone": "+27612630088",
+    "items": {
+      "WAKA DM 8000 Арбузный лёд": 2
+    },
+    "total_qty": 2,
+    "total_sum": 15000,
+    "status": "packing",
+    "status_history": [
+      {
+        "at": "2025-10-31 09:38:28",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T09:38:29",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31 09:38:38",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-31T09:38:38",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-31 09:44:37",
+        "status": "packing"
+      },
+      {
+        "at": "2025-10-31T09:44:38",
+        "status": "packing"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251031-094118": {
+    "order_id": "ORD-251031-094118",
+    "created_at": "2025-10-31 09:41:18",
+    "user_id": 6943665497,
+    "city": "Астана",
+    "address": "fdsgdfg",
+    "phone": "45654654654",
+    "items": {
+      "WAKA SoPro 30000 Клубника арбуз": 1,
+      "WAKA SoPro 30000 Ванильный крем": 1,
+      "WAKA SoPro 20000 Персик абрикос": 1,
+      "WAKA SoPro 20000 Энергетик и смородина": 1,
+      "WAKA SoPro 20000 Манго лёд": 1,
+      "WAKA SoPro 30000 Черника лёд": 1
+    },
+    "total_qty": 6,
+    "total_sum": 99300,
+    "status": "awaiting_payment",
+    "status_history": [
+      {
+        "at": "2025-10-31 09:41:18",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T09:41:19",
+        "status": "awaiting_payment"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251031-102211": {
+    "order_id": "ORD-251031-102211",
+    "created_at": "2025-10-31T10:22:11",
+    "user_id": null,
+    "sid": "SID-1761888108-3265da",
+    "city": "dfgdfg",
+    "address": "hfghgfhgf4",
+    "phone": "453645",
+    "items": {
+      "Iceberg Арктический лёд": 2,
+      "Iceberg Полярная мята": 2
+    },
+    "total_qty": 4,
+    "total_sum": 20000,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31T10:22:11",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T10:22:17",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": [
+      "SID-1761888108-3265da"
+    ]
+  },
+  "ORD-251031-103651": {
+    "order_id": "ORD-251031-103651",
+    "created_at": "2025-10-31 10:36:51",
+    "user_id": 6943665497,
+    "sid": null,
+    "city": "dgfdgdf",
+    "address": "345345gd",
+    "phone": "+27612630088",
+    "items": {
+      "WAKA SoPro 20000 Персик абрикос": 1,
+      "WAKA SoPro 20000 Манго лёд": 1
+    },
+    "total_qty": 2,
+    "total_sum": 32300,
+    "status": "paid",
+    "status_history": [
+      {
+        "at": "2025-10-31 10:36:51",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31 10:37:02",
+        "status": "paid"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251031-105707": {
+    "order_id": "ORD-251031-105707",
+    "created_at": "2025-10-31T10:57:07",
+    "user_id": 6943665497,
+    "sid": "SID-1761890097-374051",
+    "city": "dgfgfd",
+    "address": "hgfhgf",
+    "phone": "54645",
+    "items": {
+      "Pablo Ледяной шторм": 2,
+      "Pablo Мята ультра": 1,
+      "Pablo Манго": 5,
+      "WAKA Blast 30000 Холодная мята": 2,
+      "WAKA Blast 30000 Тропический микс": 2,
+      "WAKA Blast 30000 Ягодный лёд": 5,
+      "WAKA Blast 30000 Кола апельсин": 4
+    },
+    "total_qty": 21,
+    "total_sum": 268700,
+    "status": "with_courier",
+    "status_history": [
+      {
+        "at": "2025-10-31T10:57:07",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31T10:57:11",
+        "status": "paid"
+      },
+      {
+        "at": "2025-10-31 10:57:55",
+        "status": "with_courier"
+      }
+    ],
+    "archived_for": [
+      6943665497
+    ],
+    "archived_for_sids": [
+      "SID-1761890097-374051"
+    ]
+  },
+  "ORD-251031-181254": {
+    "order_id": "ORD-251031-181254",
+    "created_at": "2025-10-31T18:12:54",
+    "user_id": 7640791671,
+    "sid": "SID-1761914237-5bc0d2",
+    "city": "Риддер",
+    "address": "павпвап324",
+    "phone": "+5634534534",
+    "items": {
+      "WAKA PA 10000 Клубника с киви": 2,
+      "WAKA PA 10000 Тройная ягода": 3
+    },
+    "total_qty": 5,
+    "total_sum": 63400,
+    "status": "cancelled",
+    "status_history": [
+      {
+        "at": "2025-10-31T18:12:54",
+        "status": "awaiting_payment"
+      },
+      {
+        "at": "2025-10-31 18:13:07",
+        "status": "packing"
+      },
+      {
+        "at": "2025-10-31 18:13:11",
+        "status": "to_courier"
+      },
+      {
+        "at": "2025-10-31 18:13:16",
+        "status": "cancelled"
+      }
+    ],
+    "archived_for": [],
+    "archived_for_sids": []
+  }
+}

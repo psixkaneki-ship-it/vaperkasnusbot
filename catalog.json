@@ -1,0 +1,287 @@
+{
+  "assortments": {
+    "Одноразовые вейпы": {
+      "WAKA": {
+        "soPro DM8000i": [
+          {
+            "name": "WAKA DM 8000i Арбузный лёд",
+            "price": 8500,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-sopro-dm-8000-i-arbuz-watermelon-chill-ustroystvo-waka-club.ru_.webp",
+            "desc": "Арбузный профиль с охлаждением, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Черника",
+            "price": 8600,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/21-waka-sopro-dm-8000-i-chernika-malina-granat-ustroystvo-waka-club.ru_.webp",
+            "desc": "Ягодный профиль (черника), ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Вишнёвая шипучка",
+            "price": 8800,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/24-waka-sopro-dm-8000-i-vishnyovaya-shipuchka-ustroystvo-waka-club.ru_.webp",
+            "desc": "Вишнёвый профиль с газированным акцентом, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Тройной манго",
+            "price": 8700,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/8-waka-sopro-dm-8000-i-troynoy-mango-triple-mango-ustroystvo-waka-club.ru_.webp",
+            "desc": "Насыщенный манговый профиль, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Клубника",
+            "price": 8600,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/4-waka-sopro-dm-8000-i-klubnika-strawberry-burst-ustroystvo-waka-club.ru_.webp",
+            "desc": "Клубничный профиль, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Свежая мята",
+            "price": 8800,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/2-waka-sopro-dm-8000-i-svezhaya-myata-fresh-mint-ustroystvo-waka-club.ru_.webp",
+            "desc": "Мятный профиль, чистая свежесть, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Виноград яблоко",
+            "price": 8600,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/7-waka-sopro-dm-8000-i-vinograd-yabloko-grape-apple-ustroystvo-waka-club.ru_.webp",
+            "desc": "Смесь винограда и яблока, ~8000 затяжек."
+          },
+          {
+            "name": "WAKA DM 8000i Кофе табак",
+            "price": 8900,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/16-waka-dm-8000-i-kofe-tabak-coffee-tobacco-ustroystvo-waka-club.ru_.webp",
+            "desc": "Кофейно-табачный профиль, ~8000 затяжек."
+          }
+        ],
+        "soPro PA10000": [
+          {
+            "name": "WAKA PA 10000 Клубника с киви",
+            "price": 11900,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-strawberry-kiwi-klubnika-kivi-vid-speredi-waka-club.ru_.webp",
+            "desc": "Клубника с киви, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Тройная ягода",
+            "price": 13200,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-triple-berry-troynaya-yagoda-vid-speredi-waka-club.ru_.webp",
+            "desc": "Ягодный микс, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Какао-банан",
+            "price": 12500,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-cacao-banana-crust-kakao-bananovaya-korochka-vid-speredi-waka-club.ru_.webp",
+            "desc": "Какао-банан, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Арбуз мята",
+            "price": 12100,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-malina-arbuz-vid-speredi-waka-club.ru_.webp",
+            "desc": "Арбуз с мятным послевкусием, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Ягодный кальян",
+            "price": 12700,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-berry-shisha-yagodnyy-kalyan-vid-speredi-waka-club.ru_.webp",
+            "desc": "Ягодный кальян, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Лимон и лайм",
+            "price": 12550,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-lemon-lime-bitters-limon-laym-vid-speredi-waka-club.ru_.webp",
+            "desc": "Цитрусовый профиль (лимон и лайм), ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Вишня и гранат",
+            "price": 12650,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-cherry-pomegranate-vishnya-granat-vid-speredi-waka-club.ru_.webp",
+            "desc": "Вишня и гранат, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Фруктовые пластинки",
+            "price": 12490,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-fruktovye-plastinki-vid-speredi-waka-club.ru_.webp",
+            "desc": "Фруктовый микс, ~10 000 затяжек."
+          },
+          {
+            "name": "WAKA PA 10000 Ледяной виноград",
+            "price": 12490,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/05/1-waka-pa-10000-grape-ice-ledyanoy-vinograd-vid-speredi-waka-club.ru_.webp",
+            "desc": "Виноградный профиль с охлаждением, ~10 000 затяжек."
+          }
+        ],
+        "soPro 20000": [
+          {
+            "name": "WAKA SoPro 20000 Энергетик и смородина",
+            "price": 16000,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/06/1-waka-sopro-20000-energetik-chyornaya-smorodina-ustroystvo-waka-club.ru_.webp",
+            "desc": "Яркий тоник + ягоды, ~20 000 затяжек."
+          },
+          {
+            "name": "WAKA SoPro 20000 Клубника и малина",
+            "price": 15900,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/06/1-waka-sopro-20000-klubnika-malina-ustroystvo-waka-club.ru_.webp",
+            "desc": "Двойная ягода клубника + малина, ~20 000 затяжек."
+          },
+          {
+            "name": "WAKA SoPro 20000 Черника малина с ментолом",
+            "price": 16100,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/06/1-waka-sopro-20000-chernika-malina-mentol-ustroystvo-waka-club.ru_-1.webp",
+            "desc": "Сладкие ягоды с холодком,  ~20 000 затяжек."
+          },
+          {
+            "name": "WAKA SoPro 20000 Вишня",
+            "price": 16100,
+            "photo": "https://waka-club.ru/wp-content/uploads/2024/06/1-waka-sopro-20000-vishnya-ustroystvo-waka-club.ru_.webp",
+            "desc": "Вишня с кислым привкусом,  ~20 000 затяжек."
+          }
+        ],
+        "JUPITER": [
+          {
+            "name": "WAKA JUPITER 30000 Кислый мармелад",
+            "price": 19900,
+            "photo": "https://waka-club.ru/wp-content/uploads/2025/03/40-waka-30000-jupiter-so-vkusom-kislyy-marmelad-ustroystvo-vid-speredi-waka-club.ru_.webp",
+            "desc": "Кислый маррмелад, ~30 000 затяжек."
+          },
+          {
+            "name": "WAKA JUPITER 30000 Яблоко груша",
+            "price": 19800,
+            "photo": "https://waka-club.ru/wp-content/uploads/2025/03/30-waka-30000-jupiter-so-vkusom-yabloko-grusha-ustroystvo-vid-speredi-waka-club.ru_.webp",
+            "desc": "Микс яблоко-груша, ~30 000 затяжек."
+          }
+        ]
+      },
+      "ELFBAR": {
+        "BC5000": [
+          {
+            "name": "ELFBAR BC5000 Арбузный лёд",
+            "price": 6500,
+            "photo": "https://apkua.com/imgs/board/88/509388-1.jpg",
+            "desc": "Арбуз с холодком, ~5000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC5000 Синяя малина",
+            "price": 6700,
+            "photo": "https://smoky.in.ua/wp-content/uploads/2022/10/elfbar-bc5000ultra-blue-razz-ice-1000x1000-1.jpeg",
+            "desc": "Яркая синяя малина."
+          },
+          {
+            "name": "ELFBAR BC5000 Персик манго арбуз",
+            "price": 6900,
+            "photo": "https://basket-05.wbbasket.ru/vol888/part88899/88899608/images/big/1.webp",
+            "desc": "Трио сочных фруктов."
+          },
+          {
+            "name": "ELFBAR BC5000 Клубника банан",
+            "price": 6600,
+            "photo": "https://vapebar.pk/wp-content/uploads/2024/05/Strawberry-Banana-By-ELFBAR-BC5000-Disposable-Pod.jpg",
+            "desc": "Сладкий вкус клубники с бананом."
+          },
+          {
+            "name": "ELFBAR BC5000 Ягодный лёд",
+            "price": 6700,
+            "photo": "https://100sliv.com.ua/wp-content/uploads/2022/12/elf-bar-bc5000-ultra-blue-razz-ice-5-650mah-rechargeable-49627632812356.png",
+            "desc": "Ягодный микс с холодком."
+          },
+          {
+            "name": "ELFBAR BC5000 Ultra Малина Арбуз",
+            "price": 6800,
+            "photo": "https://100sliv.com.ua/wp-content/uploads/2022/12/Odnorazka-Elf-Bar-Raspberry-Watermelon-Malina-Arbuz-BC5000-ULTRA.jpg",
+            "desc": "Фруктовый дуо арбуз малина."
+          },
+          {
+            "name": "ELFBAR BC5000 Кола лёд",
+            "price": 6600,
+            "photo": "https://smoke.com.ua/image/cache/catalog/image/cache/catalog/image/02-product_img/01-elfbar/348-564x564.webp",
+            "desc": "Классический напиток с холодком."
+          }
+        ],
+        "BC10000": [
+          {
+            "name": "ELFBAR BC10000 Клубничный лёд",
+            "price": 9000,
+            "photo": "https://smoke-system.com/wp-content/uploads/2023/11/elfbar_new_bc-10000_0009_elf-bar-bc-10000-puffs-strawberry-ice-polunicya-lid.jpg",
+            "desc": "Клубника с холодком, ~10 000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC10000 Виноград лед",
+            "price": 9200,
+            "photo": "https://smokervapes.com/content/images/40/500x500l50nn0/elf-bar-bc-10000-puffs-grape-ice-vynohrad-lid-14236899724930.jpg",
+            "desc": "Насыщенный виноград с холодком, ~10 000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC10000 Киви клубника",
+            "price": 9500,
+            "photo": "https://uestore.in.ua/image/cache/catalog/products/Elf-Bar-BC10000-50mg5-10000-Puffs-5-900x900.jpg",
+            "desc": "Сладкое киви и клубника, ~10 000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC10000 Лимон лайм",
+            "price": 9800,
+            "photo": "https://smoke.com.ua/image/cache/catalog/image/cache/catalog/image/02-product_img/01-elfbar/420-564x564.webp",
+            "desc": "Цитрусовый дуо лимон и лайм, ~10 000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC10000 Арбуз вишня",
+            "price": 9400,
+            "photo": "https://smoke.com.ua/image/cache/catalog/image/cache/catalog/image/02-product_img/01-elfbar/429-564x564.webp",
+            "desc": "Арбуз и вишня, ~10 000 затяжек."
+          },
+          {
+            "name": "ELFBAR BC10000 Черника гамми",
+            "price": 9600,
+            "photo": "https://smoke.com.ua/image/cache/catalog/image/cache/catalog/image/02-product_img/01-elfbar/426-564x564.webp",
+            "desc": "Черника с мармеладками мишки, ~10 000 затяжек."
+          }
+        ]
+      }
+    },
+    "Снюс": {
+      "Siberia": [
+        {
+          "name": "Siberia -80° Белая сухая",
+          "price": 5200,
+          "photo": "https://nico-kz1.com/wp-content/uploads/2023/08/2-7fd8f0.png",
+          "desc": "Сверхкрепкая классика."
+        },
+        {
+          "name": "Siberia Красная",
+          "price": 5400,
+          "photo": "https://snus.co.za/wp-content/uploads/2021/06/RED-DRY-WHITE.jpg",
+          "desc": "Крепкий вкус с мятным послевкусием."
+        },
+        {
+          "name": "Siberia Синий",
+          "price": 5500,
+          "photo": "https://snus.top/wp-content/uploads/2021/02/siberia-blu-slim-1.jpg",
+          "desc": "Средняя крепость."
+        }
+      ],
+      "Pablo": [
+        {
+          "name": "Pablo Ледяной шторм",
+          "price": 5200,
+          "photo": "https://snus.top/wp-content/uploads/2021/04/pablo-x-ice-cold-snus.jpg.pagespeed.ce.khowpMUI_b.jpg",
+          "desc": "Очень крепкий, мега-холод."
+        },
+        {
+          "name": "Pablo жвачка",
+          "price": 5300,
+          "photo": "https://snus.top/wp-content/uploads/2023/04/Pablo-Exclusive-Bubble-Gum.jpg.pagespeed.ce.Sl47amlvHg.jpg",
+          "desc": "Жвачка сладкая."
+        },
+        {
+          "name": "Pablo ICE Манго",
+          "price": 5100,
+          "photo": "https://snus.top/wp-content/uploads/2023/04/Pablo-Exclusive-Mango-Ice.jpg.pagespeed.ce.dsShdT8cbK.jpg",
+          "desc": "Манго с холодком."
+        },
+        {
+          "name": "Pablo ICE Банана",
+          "price": 5100,
+          "photo": "https://snus.top/wp-content/uploads/2023/04/Pablo-Exclusive-Banana-Ice.jpg.pagespeed.ce.Cm5nMNbmSC.jpg",
+          "desc": "Банан с холодком."
+        }
+      ]
+    }
+  },
+  "currency": "₸"
+}
