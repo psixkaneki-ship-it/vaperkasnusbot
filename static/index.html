@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>ТАБАЧКА HUB — магазин</title>
+<style>
+:root{
+  --bg:#0f1216;--card:#171b21;--muted:#9aa6b2;--fg:#e9edf2;--acc:#07d287;--ink:#06130c;--line:#ffffff18;--shadow:#00000050;
+  --danger:#ef4444;--ok:#22c55e;--warn:#f59e0b;--info:#60a5fa
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,Segoe UI,Roboto;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+
+/* ====== layout ====== */
+.container{
+  max-width:1200px;width:100%;margin:0 auto;
+  padding:14px clamp(12px, 3vw, 16px);
+  display:grid;grid-template-columns:260px 1fr;gap:14px;overflow:hidden
+}
+@media (max-width:920px){
+  .container{
+    grid-template-columns:1fr;
+    padding-left:max(12px, env(safe-area-inset-left));
+    padding-right:max(12px, env(safe-area-inset-right));
+  }
+}
+main{min-width:0}
+
+/* ====== side ====== */
+.side{
+  background:var(--card);border-radius:16px;padding:12px;
+  position:sticky;top:12px;height:calc(100dvh - 24px);
+  overflow:auto;box-shadow:0 6px 16px var(--shadow)
+}
+.side h3{margin:0 0 8px 0}
+.drawerBtn{display:none}
+@media(max-width:920px){
+  .drawerBtn{
+    display:inline-flex;gap:8px;align-items:center;
+    background:var(--acc);color:var(--ink); /* зелёная «Меню» */
+    border:0;padding:10px 12px;border-radius:12px;font-weight:800;cursor:pointer
+  }
+  .side{
+    position:fixed; inset:0 auto 0 0; width:min(88vw, 340px);
+    transform:translateX(-101%); transition:transform .2s ease; z-index:60; will-change:transform;
+  }
+  .side.open{ transform:none; }
+  .side .close{
+    position:absolute;right:10px;top:10px;
+    background:#2b0e10; /* красная «X» */
+    border:1px solid var(--danger); color:var(--danger);
+    border-radius:12px;padding:8px 12px; font-weight:800; cursor:pointer
+  }
+  .side .close:hover{ filter:brightness(1.1) }
+}
+
+/* ====== main blocks ====== */
+.block{background:var(--card);border-radius:16px;padding:12px;box-shadow:0 6px 16px var(--shadow)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.badge{color:var(--muted)}
+.pill{background:#0b0f13;border:1px solid var(--line);padding:8px 10px;border-radius:999px}
+.cartBtn{background:var(--acc);color:var(--ink);border:0;border-radius:12px;padding:10px 14px;font-weight:800;cursor:pointer}
+
+/* ====== SORT BTN ====== */
+.sortWrap{position:relative}
+.sortBtn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:#0b0f13;
+  color:var(--fg);
+  border:1px solid var(--line);
+  padding:8px 12px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:800;
+}
+.sortBtn:hover{
+  background:#0e1217;
+}
+.sortIcon{
+  width:18px;
+  height:18px;
+  position:relative;
+  display:inline-block;
+  color:currentColor;
+}
+.sortIcon:before,
+.sortIcon:after{
+  content:"";
+  position:absolute;
+  border-radius:2px;
+  background:currentColor;
+}
+.sortIcon:before{
+  left:1px;
+  top:0;
+  bottom:0;
+  width:2px;
+  box-shadow:14px 0 0 currentColor;
+}
+.sortIcon:after{
+  left:5px;
+  right:5px;
+  height:2px;
+  top:4px;
+  box-shadow:0 6px 0 currentColor,0 12px 0 currentColor;
+}
+.sortMenu{
+  position:absolute;top:calc(100% + 6px);left:0;min-width:220px;
+  background:#0b0f13;border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 8px 24px var(--shadow);display:none;z-index:50;overflow:hidden
+}
+.sortMenu.open{display:block}
+.sortItem{display:flex;align-items:center;gap:8px;padding:10px 12px;cursor:pointer}
+.sortItem:hover{background:#ffffff10}
+.sortItem.active{background:#ffffff18;font-weight:800}
+
+/* ====== cards grid ====== */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:920px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{
+  background:#12161c;border:1px solid var(--line);border-radius:16px;padding:12px;
+  display:flex;flex-direction:column;gap:10px;min-height:0;
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.thumb{aspect-ratio:1.35/1;background:#0b0f13;border-radius:12px;position:relative;overflow:hidden}
+.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#ffffff05,transparent 40%)}
+.thumb img{width:100%;height:100%;object-fit:cover;border-radius:12px;transition:transform .22s ease;will-change:transform}
+.hit{position:absolute;left:8px;top:8px;background:#ff4d4d;color:#fff;font-size:11px;padding:3px 6px;border-radius:999px}
+
+/* ► выравнивание карточек */
+.title{
+  font-weight:800;
+  line-height:1.35;
+  display:-webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: calc(1.35em * 2);
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.muted{
+  color: var(--muted);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: calc(1.35em * 3);
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+@media (min-width: 720px){ .muted{ -webkit-line-clamp:4; min-height:calc(1.35em*4);} }
+@media (min-width:1100px){ .muted{ -webkit-line-clamp:5; min-height:calc(1.35em*5);} }
+
+.spacer{ flex: 1; }
+.price{font-weight:900;margin-top:2px;line-height:1.35;min-height:1.35em}
+.qty{display:flex;align-items:center;gap:8px;margin-top:4px}
+.qty button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:#0b0f13;color:var(--fg);font-size:18px;cursor:pointer}
+.qty .num{min-width:28px;text-align:center;font-weight:800}
+.add{margin-top:8px;background:var(--acc);color:var(--ink);border:0;border-radius:10px;padding:10px 12px;font-weight:800;cursor:pointer}
+
+/* hover для мыши */
+@media (hover:hover) and (pointer:fine){
+  .card:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px var(--shadow);
+    border-color: #ffffff26;
+  }
+  .card:hover .thumb img{ transform: scale(1.03); }
+}
+
+/* ====== accordion ====== */
+.accordion-item{border:1px solid var(--line);border-radius:12px;margin:6px 0;overflow:hidden;background:#0b0f1330}
+.accordion-item + .accordion-item{margin-top:8px}
+.accordion-head{display:flex;align-items:center;gap:8px;width:100%;padding:10px 12px;border:0;background:transparent;color:var(--fg);cursor:pointer}
+.accordion-head .chev{margin-left:auto;transition:transform .18s ease}
+.accordion-item[aria-expanded="true"]>.accordion-head .chev{transform:rotate(90deg)}
+.accordion-body{max-height:0;overflow:hidden;transition:max-height .22s ease;}
+.accordion-body.scrolling{overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.accordion-body-inner{padding:6px 8px 10px}
+.accordion-btn{display:block;width:100%;text-align:left;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#0b0f13;color:var(--fg);margin:6px 0;cursor:pointer}
+.accordion-btn:hover{background:#ffffff0a}
+.accordion-btn.active{outline:2px solid #ffffff12;background:#ffffff12}
+.depth-1{margin-left:8px}
+.depth-2{margin-left:16px}
+
+/* ====== support ====== */
+.fab{
+  position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:999px;background:var(--acc);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;box-shadow:0 10px 28px var(--shadow);z-index:90;border:0
+}
+.panel{
+  position:fixed;right:16px;bottom:84px;width:min(92vw,360px);height:460px;background:var(--card);
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;display:none;flex-direction:column;z-index:90;box-shadow:0 8px 24px var(--shadow)
+}
+.panel.open{display:flex}
+.panel .head{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.msgrow{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start}
+.msgrow.me{grid-template-columns:1fr auto}
+.msgrow.me .meta{text-align:right}
+.avatar{width:28px;height:28px;border-radius:50%;background:#22303a;color:#a5c7ff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.meta{font-size:12px;color:var(--muted);margin-top:2px}
+.bubble{max-width:100%;padding:10px 12px;border-radius:14px;margin-top:2px;white-space:pre-wrap;word-wrap:break-word}
+.bubble img{max-width:100%;height:auto;border-radius:10px;display:block;margin-bottom:6px}
+.me .bubble{background:#0e1a12}
+.admin .bubble{background:#16232d}
+.form{display:flex;gap:8px;border-top:1px solid var(--line);padding:10px}
+.form input[type="text"]{flex:1;background:#0b0f13;border:1px solid var(--line);border-radius:10px;color:var(--fg);padding:10px}
+.form button{background:var(--acc);color:var(--ink);border:0;border-radius:10px;padding:10px 14px;font-weight:800;cursor:pointer}
+.attachBtn{background:#0b0f13;border:1px solid var(--line);color:var(--fg)}
+.preview{display:none;align-items:center;gap:8px;padding:8px;border-top:1px dashed var(--line);background:#0b0f13}
+.preview img{width:54px;height:54px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.preview .rm{background:#2a2f36;border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:6px 8px;cursor:pointer}
+
+/* ====== modals ====== */
+.modal{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;z-index:95}
+.modal.open{display:flex}
+.modal .box{
+  width:min(640px,94vw);max-height:90vh;overflow:auto;background:var(--card);
+  border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 10px 28px var(--shadow)
+}
+.modal .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.modal .row{grid-template-columns:1fr}}
+.modal input,.modal textarea{width:100%;background:#0b0f13;border:1px solid var(--line);border-radius:10px;color:var(--fg);padding:10px}
+.modal .actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.modal button{background:var(--acc);color:var(--ink);border:0;border-radius:10px;padding:10px 14px;font-weight:800;cursor:pointer}
+
+/* ====== misc ====== */
+#ordersWrap{max-height:50vh;overflow:auto}
+hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+.small{font-size:12px;color:var(--muted)}
+.warn{color:var(--danger)}
+.ok{color:var(--ok)}
+.order{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0}
+.status{font-weight:800}
+.status.status-awaiting_payment{color:var(--warn)}
+.status.status-paid{color:var(--ok)}
+.status.status-shipped{color:var(--info)}
+.status.status-delivered{color:var(--ok)}
+.status.status-cancelled,.status.status-refund{color:var(--danger)}
+
+/* toast */
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;background:#0b0f13;color:var(--fg);
+  border:1px solid var(--line);padding:8px 12px;border-radius:10px;display:none;z-index:100;box-shadow:0 6px 16px var(--shadow)}
+.show{display:block}
+.hidden{display:none!important}
+ul.clean{margin:6px 0 0 0;padding-left:18px}
+</style>
+
+</head>
+<body>
+<div class="container">
+  <!-- SIDE -->
+  <aside class="side" id="side">
+    <button class="close" type="button" onclick="side.classList.remove('open')">✕</button>
+    <h3>Каталог</h3>
+    <div id="cats"><div class="small">Загрузка…</div></div>
+  </aside>
+
+  <!-- MAIN -->
+  <main style="display:flex;flex-direction:column;gap:14px;min-width:0">
+    <div class="block topbar">
+      <button class="drawerBtn" type="button" onclick="side.classList.add('open')">☰ Меню</button>
+      <div style="min-width:0"><b>ТАБАЧКА HUB</b> · <span class="badge">веб-версия</span></div>
+
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="pill">Валюта: <b id="cur">₸</b></span>
+
+        <!-- SORT -->
+        <div class="sortWrap">
+          <button type="button" class="sortBtn" id="sortBtn" onclick="toggleSortMenu()">
+            <span class="sortIcon" aria-hidden="true"></span>
+            <span>Сортировка: <b id="sortLabel">без</b></span>
+          </button>
+          <div class="sortMenu" id="sortMenu" role="menu">
+            <div class="sortItem" data-mode="none"       onclick="onPickSort(this)">Без сортировки</div>
+            <div class="sortItem" data-mode="price_asc"  onclick="onPickSort(this)">Дешевле → дороже</div>
+            <div class="sortItem" data-mode="price_desc" onclick="onPickSort(this)">Дороже → дешевле</div>
+            <div class="sortItem" data-mode="name_asc"   onclick="onPickSort(this)">По алфавиту (A–Я)</div>
+          </div>
+        </div>
+
+        <button class="cartBtn" type="button" onclick="openCheckout()">🛒 Корзина <span id="cartCount">0</span></button>
+        <button class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="openOrders()">Мои заказы</button>
+      </div>
+    </div>
+
+    <!-- РЕКОМЕНДАЦИИ -->
+    <section class="block" id="recBlock">
+      <h3 style="margin:0 0 8px">Рекомендуем</h3>
+      <div class="grid" id="recGrid"></div>
+    </section>
+
+    <!-- ЛИСТИНГ -->
+    <section class="block hidden" id="listSec">
+      <h3 id="listTitle" style="margin:0 0 8px">Все товары</h3>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+</div>
+
+<!-- SUPPORT FAB + PANEL -->
+<button class="fab" id="fab" title="Поддержка" type="button">💬</button>
+<div class="panel" id="panel">
+  <div class="head">
+    <b>Поддержка</b>
+    <button class="drawerBtn" type="button" onclick="panel.classList.remove('open')">✕</button>
+  </div>
+  <div class="log" id="chat"></div>
+  <div class="preview" id="attachPreview">
+    <img id="attachImg" alt="preview"/>
+    <div style="display:flex; gap:8px; align-items:center; flex:1; min-width:0">
+      <div class="small" id="attachMeta" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Файл</div>
+      <button class="rm" type="button" onclick="clearAttach()">Убрать</button>
+    </div>
+  </div>
+  <form class="form" id="supportForm" onsubmit="sendSupport(event)">
+    <input id="msg" name="text" type="text" placeholder="Напишите сообщение…" autocomplete="off"/>
+    <input id="fileInput" type="file" accept="image/*" hidden onchange="onPickFile(event)"/>
+    <button class="attachBtn" type="button" onclick="document.getElementById('fileInput').click()">📎</button>
+    <button id="supportSendBtn" type="submit">Отправить</button>
+  </form>
+</div>
+
+<!-- CHECKOUT, ORDERS, QUICK VIEW -->
+<div class="modal" id="checkout"><div class="box">
+  <h3 style="margin:0 0 8px">Оформление заказа</h3>
+  <div id="missingWarn" class="small warn" style="display:none;margin:0 0 6px"></div>
+  <div class="row">
+    <input id="city" placeholder="Город"/>
+    <input id="phone" placeholder="Телефон"/>
+  </div>
+  <input id="address" placeholder="Адрес доставки" style="margin-top:8px"/>
+  <div id="rulesWarn" class="small warn" style="display:none;margin-top:6px"></div>
+  <hr/>
+  <div id="cartList" class="small"></div>
+  <hr/>
+  <div class="actions">
+    <button id="btnClearCart" class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="clearCartUI()">🗑️ Очистить корзину</button>
+    <button id="btnCheckout" type="button" class="cartBtn" onclick="doCheckout()">Оформить</button>
+    <button class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="closeCheckout()">Отмена</button>
+  </div>
+  <div id="payArea" style="display:none">
+    <hr/>
+    <div id="payText" class="small"></div>
+    <div id="payUX" class="small" style="margin-top:10px;display:none">
+      <div style="font-size:16px;font-weight:900;margin-bottom:6px">Оплата</div>
+      <div id="payBig" style="background:#0b0f13;border:1px solid var(--line);padding:12px;border-radius:10px">
+        <div style="font-size:15px;margin-bottom:10px">Скиньте оплату на эти реквизиты и укажите в квитанции <b>код заказа</b>.</div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px">
+          <div style="min-width:0;flex:1">
+            <div class="muted" style="font-size:12px">Карта</div>
+            <div id="payCard" style="font-size:20px;font-weight:900;letter-spacing:.5px"></div>
+          </div>
+          <button type="button" class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" onclick="copyCard()">Копировать карту</button>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <div style="min-width:0;flex:1">
+            <div class="muted" style="font-size:12px">Код для квитанции</div>
+            <div id="payCode" style="font-size:20px;font-weight:900"></div>
+          </div>
+          <button type="button" class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" onclick="copyCode()">Копировать код</button>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <input type="file" id="rcpt" accept="image/*,application/pdf,.pdf"/>
+      <button class="cartBtn" type="button" onclick="sendReceipt()">Отправить квитанцию</button>
+      <span id="rcptInfo" class="small"></span>
+    </div>
+  </div>
+</div></div>
+
+<div class="modal" id="ordersModal"><div class="box" style="display:flex;flex-direction:column;max-height:85vh;">
+  <h3 style="margin:0 0 8px">Мои заказы</h3>
+  <div id="ordersWrap" class="small" style="min-height:80px;flex:1;overflow:auto;padding-right:4px;">Загрузка…</div>
+  <hr/>
+  <div class="small">Проверить статус по номеру:</div>
+  <div class="row" style="gap:8px">
+    <input id="statusInput" placeholder="Например, ORD-250101-123456"/>
+    <button class="cartBtn" type="button" onclick="checkStatus()">Проверить</button>
+  </div>
+  <div id="statusView" class="small" style="margin-top:8px"></div>
+  <hr/>
+  <div class="actions" style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;">
+    <button class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="refreshOrders()">Обновить</button>
+    <button class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="clearOrders()">Очистить историю</button>
+    <button class="cartBtn" type="button" onclick="closeOrders()">Закрыть</button>
+  </div>
+</div></div>
+
+<div class="modal" id="qvModal">
+  <div class="box" style="display:flex;flex-direction:column;gap:10px;max-width:720px;">
+    <h3 id="qvName" style="margin:0"></h3>
+    <img id="qvImg" class="qv-img" alt=""/>
+    <div id="qvDesc" class="small" style="white-space:pre-wrap"></div>
+    <div class="qv-row">
+      <div><b id="qvPrice" style="font-size:18px"></b></div>
+      <div style="display:flex;gap:8px;align-items:center;justify-content:flex-end">
+        <button class="cartBtn" style="background:#0b0f13;border:1px solid var(--line);color:var(--fg)" type="button" onclick="closeQuickView()">Закрыть</button>
+        <button class="cartBtn" id="qvAddBtn" type="button">Добавить в корзину</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* ===== DOM ===== */
+const side      = document.getElementById('side');
+const grid      = document.getElementById('grid');
+const listSec   = document.getElementById('listSec');
+const recBlock  = document.getElementById('recBlock');
+const recGrid   = document.getElementById('recGrid');
+const listTitle = document.getElementById('listTitle');
+const cartCount = document.getElementById('cartCount');
+const panel     = document.getElementById('panel');
+const toastEl   = document.getElementById('toast');
+const curEl     = document.getElementById('cur');
+const ordersModal = document.getElementById('ordersModal');
+const checkoutModal = document.getElementById('checkout');
+const chatLog   = document.getElementById('chat');
+const fileInput = document.getElementById('fileInput');
+const attachBox = document.getElementById('attachPreview');
+const attachImg = document.getElementById('attachImg');
+const attachMeta= document.getElementById('attachMeta');
+
+/* ===== TG UID helpers ===== */
+function parseTgFromTelegram(){ try{ const id=Telegram?.WebApp?.initDataUnsafe?.user?.id; return id?Number(id):null; }catch{return null;} }
+let TG_UID = parseTgFromTelegram() || null;
+// ➕ fallback: берем ?tg= из URL, если нет WebApp
+(function applyTgFromQuery(){
+  if (TG_UID) return;
+  try{
+    const q = new URLSearchParams(location.search).get('tg');
+    if (q && /^\d+$/.test(q)) TG_UID = Number(q);
+  }catch{}
+})();
+
+/* ===== state ===== */
+let CATALOG  = {};
+let CURRENCY = "₸";
+let CART     = {};
+let SID      = null;
+let isCheckoutBusy = false;
+let ATTACH_FILE = null;
+let LAST_CARD_PLAIN = null;
+window.SUPPORT_AVATAR = "/static/support.png";
+
+/* ===== SORT STATE ===== */
+let SORT_MODE = 'none'; // 'none' | 'price_asc' | 'price_desc' | 'name_asc'
+const sortMenuEl = document.getElementById('sortMenu');
+const sortLabel  = document.getElementById('sortLabel');
+function toggleSortMenu(){ sortMenuEl?.classList.toggle('open'); }
+document.addEventListener('click',(e)=>{ if(!e.target.closest('.sortWrap')) sortMenuEl?.classList.remove('open'); });
+function onPickSort(el){
+  SORT_MODE = el?.dataset?.mode || 'none';
+  updateSortLabel();
+  rerenderCurrentView();
+}
+function updateSortLabel(){
+  const map = {none:'без', price_asc:'дешевле', price_desc:'дороже', name_asc:'по алфавиту'};
+  if (sortLabel) sortLabel.textContent = map[SORT_MODE] || 'без';
+  if (sortMenuEl){
+    [...sortMenuEl.querySelectorAll('.sortItem')].forEach(i=>{
+      i.classList.toggle('active', i.dataset.mode===SORT_MODE);
+    });
+  }
+}
+function applySort(items){
+  const arr = Array.isArray(items) ? items.slice() : [];
+  switch (SORT_MODE) {
+    case 'price_asc':  arr.sort((a,b)=>(+a.price||0)-(+b.price||0)); break;
+    case 'price_desc': arr.sort((a,b)=>(+b.price||0)-(+a.price||0)); break;
+    case 'name_asc':   arr.sort((a,b)=>String(a.name||'').localeCompare(String(b.name||''),'ru')); break;
+    case 'none': default: break;
+  }
+  return arr;
+}
+
+/* ===== support dedup ===== */
+const SEEN_SUPPORT_KEYS = new Set();
+function makeMsgKey(m){ return [String(m.at||''),String(m.from||''),String(m.text||''),String(m.image_url||'')].join('|'); }
+function markSeen(m){ SEEN_SUPPORT_KEYS.add(makeMsgKey(m)); }
+function isSeen(m){ return SEEN_SUPPORT_KEYS.has(makeMsgKey(m)); }
+
+/* ===== misc helpers ===== */
+function toast(t){ toastEl.textContent=t; toastEl.classList.add('show'); setTimeout(()=>toastEl.classList.remove('show'),1600); }
+function isItem(o){ return o && typeof o==='object' && ('name' in o) && ('price' in o); }
+function collectItems(node, out){
+  if (!node) return;
+  if (Array.isArray(node)){ node.forEach(n=>collectItems(n,out)); return; }
+  if (typeof node==='object'){
+    if (isItem(node)){ out.push(node); return; }
+    Object.values(node).forEach(n=>collectItems(n,out));
+  }
+}
+function allItems(){ const out=[]; collectItems(CATALOG,out); return out; }
+function itemsInBrand(cat, brand){
+  const out=[]; const subtree = (CATALOG?.[cat]||{})?.[brand] || {};
+  collectItems(subtree, out); return out;
+}
+
+/* cart storage */
+function loadCart(){ try{ CART = JSON.parse(localStorage.getItem('cart')||'{}')||{}; }catch{ CART={} } }
+function saveCart(){ try{ localStorage.setItem('cart', JSON.stringify(CART||{})); }catch{} }
+function updateCartCount(){ let n=0; for(const k in CART) n+= Number(CART[k]||0); cartCount.textContent = n; }
+function clearCartUI(){ CART = {}; saveCart(); updateCartCount(); renderCartList(); toast('🧹 Корзина очищена'); closeCheckout(); }
+
+/* ===== cards ===== */
+function makeCard(it){
+  const el=document.createElement('div'); el.className='card clickable';
+  el.setAttribute('role','button'); el.tabIndex=0;
+  el.setAttribute('aria-label', String(it.name||'Товар'));
+  const placeholder='data:image/svg+xml;utf8,'+
+    '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480"><rect width="100%" height="100%" fill="%230b0f13"/>'+
+    '<text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui" font-size="20" fill="%239aa6b2">Фото скоро</text></svg>';
+  const src=(it.photo&&String(it.photo))||placeholder;
+
+  el.innerHTML = `
+    <div class="thumb">
+      <img src="${src.replace(/"/g,'&quot;')}" alt="">
+      ${it.hit?'<span class="hit">ХИТ</span>':''}
+    </div>
+    <div class="title">${String(it.name||'')}</div>
+    <div class="muted" title="${String(it.desc||'').replace(/"/g,'&quot;')}">${String(it.desc||'')}</div>
+    <div class="price">${(+it.price||0).toLocaleString('ru-RU')} ${CURRENCY}</div>
+    <div class="spacer"></div>
+    <div class="qty">
+      <button class="m" type="button">−</button>
+      <div class="num">0</div>
+      <button class="p" type="button">+</button>
+    </div>
+    <button class="add" type="button" disabled style="opacity:.7;cursor:not-allowed">Добавить</button>`;
+
+  let q=0; const num=el.querySelector('.num'); const addBt=el.querySelector('.add');
+  const sync=()=>{ num.textContent=q; const on=q>0; addBt.disabled=!on; addBt.style.opacity=on?'1':'.7'; addBt.style.cursor=on?'pointer':'not-allowed'; };
+  el.querySelector('.m').onclick=()=>{ q=Math.max(0,q-1); sync(); };
+  el.querySelector('.p').onclick=()=>{ q++; sync(); };
+  el.querySelector('.add').onclick=()=>{ if(q>0){ CART[it.name]=(CART[it.name]||0)+q; q=0; sync(); saveCart(); updateCartCount(); renderCartList(); toast('Добавлено в корзину'); } };
+
+  // быстрый просмотр
+  const open = ()=> openQuickView(it);
+  el.addEventListener('click', e=>{
+    const t=e.target;
+    if (t.closest('.qty') || t.classList.contains('add')) return;
+    open();
+  });
+  el.addEventListener('keydown', e=>{
+    if (e.key==='Enter' || e.key===' ') { e.preventDefault(); open(); }
+  });
+
+  return el;
+}
+function renderList(items, target){
+  target.innerHTML=""; (items||[]).filter(isItem).forEach(it=>{ try{ target.appendChild(makeCard(it)); }catch(e){ console.error(e); }}); 
+}
+
+/* ===== view helpers ===== */
+let CURRENT_VIEW = 'recs'; // 'recs' | 'list'
+let CURRENT_LIST_ITEMS = []; // последняя выборка списка (для повторной сортировки)
+
+function showOnlyRecs(){
+  CURRENT_VIEW = 'recs';
+  const items = applySort(allItems());
+  recGrid.innerHTML = '';
+  renderList(items, recGrid);
+  recBlock.classList.remove('hidden');
+  listSec.classList.add('hidden');
+}
+function switchToList(){
+  CURRENT_VIEW = 'list';
+  recBlock.classList.add('hidden');
+  listSec.classList.remove('hidden');
+}
+function rerenderCurrentView(){
+  if (CURRENT_VIEW === 'recs'){
+    showOnlyRecs();
+  } else {
+    const items = applySort(CURRENT_LIST_ITEMS);
+    renderList(items, grid);
+  }
+}
+
+/* ===== accordion core ===== */
+function toggleAccordion(item, open = null){
+  const body  = item.querySelector('.accordion-body');
+  const inner = item.querySelector('.accordion-body-inner');
+  if (!body || !inner) return;
+  const isOpen = item.getAttribute('aria-expanded') === 'true';
+  const want   = (open === null) ? !isOpen : !!open;
+  if (want){
+    const parent = item.parentElement;
+    if (parent){
+      [...parent.children].forEach(sib=>{
+        if (sib !== item && sib.classList?.contains('accordion-item')) collapseItem(sib);
+      });
+    }
+  }
+  want ? expandItem(item) : collapseItem(item);
+
+  function expandItem(it){
+    const b  = it.querySelector('.accordion-body');
+    const inr= it.querySelector('.accordion-body-inner');
+    if (!b || !inr) return;
+    b.style.overflow='hidden';
+    b.style.maxHeight = inr.scrollHeight + 'px';
+    void b.offsetHeight;
+    b.style.maxHeight = inr.scrollHeight + 'px';
+    it.setAttribute('aria-expanded','true');
+    const onEnd=()=>{ if (it.getAttribute('aria-expanded')==='true'){ b.style.maxHeight='none'; b.style.overflow='visible'; } b.removeEventListener('transitionend', onEnd); };
+    b.addEventListener('transitionend', onEnd);
+  }
+  function collapseItem(it){
+    const b  = it.querySelector('.accordion-body');
+    const inr= it.querySelector('.accordion-body-inner');
+    if (!b || !inr) return;
+    if (getComputedStyle(b).maxHeight==='none'){ b.style.maxHeight = inr.scrollHeight + 'px'; void b.offsetHeight; }
+    b.style.overflow='hidden'; b.style.maxHeight='0px'; it.setAttribute('aria-expanded','false');
+  }
+}
+function makeSection(title, depth = 0){
+  const wrap = document.createElement('div');
+  wrap.className = 'accordion-item depth-' + depth;
+  wrap.setAttribute('aria-expanded','false');
+  wrap.innerHTML = `
+    <button class="accordion-head" type="button">
+      <span>${title}</span>
+      <span class="chev">▸</span>
+    </button>
+    <div class="accordion-body"><div class="accordion-body-inner"></div></div>
+  `;
+  wrap.querySelector('.accordion-head').onclick = () => toggleAccordion(wrap);
+  return wrap;
+}
+
+/* === BUILD SIDE (бренды с/без линеек) === */
+function buildSideAccordion(){
+  const root = document.getElementById('cats');
+  root.innerHTML = '';
+
+  const allBtn = document.createElement('button');
+  allBtn.className = 'accordion-btn';
+  allBtn.textContent = 'Все товары';
+  allBtn.onclick = () => {
+    root.querySelectorAll('.accordion-btn').forEach(b=>b.classList.remove('active'));
+    allBtn.classList.add('active');
+    listTitle.textContent = 'Все товары';
+    CURRENT_LIST_ITEMS = allItems();
+    renderList(applySort(CURRENT_LIST_ITEMS), grid);
+    switchToList();
+    if (innerWidth < 920) side.classList.remove('open');
+  };
+  root.appendChild(allBtn);
+
+  Object.keys(CATALOG || {}).forEach(catName=>{
+    const catSec  = makeSection(catName, 0);
+    const catBody = catSec.querySelector('.accordion-body-inner');
+
+    catSec.querySelector('.accordion-head').addEventListener('click', ()=>{
+      root.querySelectorAll('.accordion-btn').forEach(b=>b.classList.remove('active'));
+      const arr = []; collectItems(CATALOG[catName], arr);
+      listTitle.textContent = catName;
+      CURRENT_LIST_ITEMS = arr;
+      renderList(applySort(CURRENT_LIST_ITEMS), grid);
+      switchToList();
+    });
+
+    Object.keys(CATALOG[catName] || {}).forEach(brandName=>{
+      const brandSec  = makeSection(brandName, 1);
+      const brandBody = brandSec.querySelector('.accordion-body-inner');
+
+      const brandNode = CATALOG[catName][brandName];
+      const lineKeys  = Object.keys(brandNode||{});
+      const hasLines  = lineKeys.some(k => Array.isArray(brandNode[k]));
+
+      brandSec.querySelector('.accordion-head').addEventListener('click', ()=>{
+        root.querySelectorAll('.accordion-btn').forEach(b=>b.classList.remove('active'));
+        const items = itemsInBrand(catName, brandName);
+        listTitle.textContent = `${catName} · ${brandName}`;
+        CURRENT_LIST_ITEMS = items;
+        renderList(applySort(CURRENT_LIST_ITEMS), grid);
+        switchToList();
+        if (innerWidth < 920) side.classList.remove('open');
+      });
+
+      if (hasLines){
+        lineKeys.forEach(lineName=>{
+          const lineVal = brandNode[lineName];
+          if (!Array.isArray(lineVal)) return;
+          const btn = document.createElement('button');
+          btn.className = 'accordion-btn';
+          btn.textContent = lineName;
+          btn.onclick = ()=>{
+            root.querySelectorAll('.accordion-btn').forEach(b=>b.classList.remove('active'));
+            btn.classList.add('active');
+            const items = [];
+            collectItems(lineVal, items);
+            listTitle.textContent = `${catName} · ${brandName} · ${lineName}`;
+            CURRENT_LIST_ITEMS = items;
+            renderList(applySort(CURRENT_LIST_ITEMS), grid);
+            switchToList();
+            if (innerWidth < 920) side.classList.remove('open');
+          };
+          brandBody.appendChild(btn);
+        });
+      }
+      catBody.appendChild(brandSec);
+    });
+
+    root.appendChild(catSec);
+  });
+}
+
+/* ===== support UI ===== */
+document.getElementById('fab').onclick = async () => {
+  panel.classList.toggle('open');
+  startSSE();
+  if (!panel.classList.contains('open')) return;
+  try {
+    const headers = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {};
+    const js = await fetch('/api/support/history', { credentials: 'include', cache:'no-store', headers }).then(r => r.json());
+    if (js?.ok && Array.isArray(js.data)) renderHistory(js.data);
+  } catch {}
+};
+function fmtTimeISO(atRaw){
+  if(!atRaw) return '';
+  let d = new Date(atRaw);
+  if(isNaN(d)) d = new Date(String(atRaw).replace(' ','T'));
+  if(isNaN(d)) return '';
+  return `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+}
+let userIsNearBottom = true;
+chatLog.addEventListener('scroll', ()=>{
+  const delta = chatLog.scrollHeight - chatLog.scrollTop - chatLog.clientHeight;
+  userIsNearBottom = delta < 80;
+});
+function ensureVisible(){ if (userIsNearBottom) chatLog.scrollTop = chatLog.scrollHeight; }
+function appendRow(role, text, at, imageUrl=null){
+  const row = document.createElement('div'); row.className='msgrow ' + (role==='me'?'me':'admin');
+  const avatar = document.createElement('div'); avatar.className='avatar';
+  if (role==='admin' && window.SUPPORT_AVATAR){
+    const img = document.createElement('img'); img.src = window.SUPPORT_AVATAR; img.onerror = ()=>{ avatar.textContent='S'; }; avatar.appendChild(img);
+  } else { avatar.textContent = (role==='me'?'В':'S'); }
+  const meta = document.createElement('div'); meta.className='meta'; meta.textContent = (role==='me'?'Вы':'Support') + (at?` · ${fmtTimeISO(at)}`:'');
+  const bubble = document.createElement('div'); bubble.className='bubble';
+  if (imageUrl){ const im=document.createElement('img'); im.src=imageUrl; im.alt='photo'; bubble.appendChild(im); }
+  if (text) bubble.appendChild(document.createTextNode(text));
+  if (role==='me'){ row.appendChild(document.createElement('div')); const wrap=document.createElement('div'); wrap.appendChild(meta); wrap.appendChild(bubble); row.appendChild(wrap); row.classList.add('me'); }
+  else{ row.appendChild(avatar); const wrap=document.createElement('div'); wrap.appendChild(meta); wrap.appendChild(bubble); row.appendChild(wrap); }
+  chatLog.appendChild(row); ensureVisible();
+}
+function renderHistory(items){ (items||[]).forEach(m=>{ if (isSeen(m)) return; markSeen(m); appendRow(m.from==='user'?'me':'admin', m.text||'', m.at||'', m.image_url||null); }); }
+function onPickFile(ev){
+  const f = ev.target.files?.[0] || null; ATTACH_FILE = f || null;
+  if (!ATTACH_FILE){ clearAttach(); return; }
+  const url = URL.createObjectURL(ATTACH_FILE);
+  attachImg.src = url; attachMeta.textContent = `${ATTACH_FILE.name} · ${Math.ceil(ATTACH_FILE.size/1024)} КБ`;
+  attachBox.style.display='flex';
+}
+function clearAttach(){
+  if (attachImg.src && attachImg.src.startsWith('blob:')) { try{ URL.revokeObjectURL(attachImg.src); }catch{} }
+  ATTACH_FILE = null; fileInput.value = '';
+  attachBox.style.display='none'; attachImg.src=''; attachMeta.textContent='';
+}
+async function sendSupport(e){
+  e.preventDefault();
+  const input = document.getElementById('msg'); const btn = document.getElementById('supportSendBtn');
+  const text = (input.value || '').trim(); if (!text && !ATTACH_FILE) return;
+  btn.disabled = true;
+  try{
+    if (ATTACH_FILE){
+      const fd = new FormData(); fd.append('file', ATTACH_FILE); if (text) fd.append('caption', text); if (SID) fd.append('sid', String(SID));
+      const r = await fetch('/api/support/upload' + (SID?`?sid=${encodeURIComponent(SID)}`:''), {
+        method:'POST', body:fd, credentials:'include',
+        headers: Object.assign({}, SID?{'X-SID': String(SID)}:{}, TG_UID?{'X-Telegram-User-Id': String(TG_UID)}:{})
+      });
+      const js = await r.json();
+      if (js?.ok && js.data){ const msg=js.data; if (!isSeen(msg)){ markSeen(msg); appendRow('me', msg.text||'', msg.at||'', msg.image_url||null); } input.value=''; clearAttach(); }
+      else toast('Не удалось отправить фото');
+    }else{
+      const r = await fetch('/api/support/send', {
+        method:'POST', credentials:'include',
+        headers: Object.assign({'Content-Type':'application/json'}, SID?{'X-SID': String(SID)}:{}, TG_UID?{'X-Telegram-User-Id': String(TG_UID)}:{}),
+        body: JSON.stringify({ text, sid: SID })
+      });
+      const js = await r.json();
+      if (js?.ok && js.data){ const msg=js.data; if (!isSeen(msg)){ markSeen(msg); appendRow('me', msg.text, msg.at); } input.value=''; }
+      else toast('Не удалось отправить сообщение');
+    }
+  }catch{ toast('Ошибка отправки'); }
+  finally{ btn.disabled=false; }
+}
+
+/* ===== SSE ===== */
+let LAST_SSE_AT = Date.now(); let SSE_STALE_TIMER = null;
+function startSSE(){
+  if (window.__supportSSE) return;
+  try{
+    const url = TG_UID ? `/api/support/stream?tg=${encodeURIComponent(String(TG_UID))}` : '/api/support/stream';
+    const es = new EventSource(url, {withCredentials:true}); window.__supportSSE = es;
+    const beat=()=>{LAST_SSE_AT = Date.now();};
+    es.onopen=beat;
+    es.onmessage=(e)=>{ beat(); if(!e.data) return; let data; try{data=JSON.parse(e.data);}catch{return;}
+      if(data.type==='msg'){
+        const m={at:data.at||new Date().toISOString(),from:data.from||'admin',text:data.text||'',image_url:data.image_url||null};
+        if(isSeen(m))return; markSeen(m); appendRow(m.from==='user'?'me':'admin',m.text,m.at,m.image_url);
+      }
+      if(data.type==='order'){
+        // 🔄 live-синхронизация статусов: обновим строку и перерисуем список
+        if (typeof updateOrderStatus==='function') updateOrderStatus(data.order_id, data.status);
+        if (typeof renderOrders==='function') refreshOrders();
+        toast(`Заказ ${data.order_id}: ${data.status}`);
+      }
+    };
+    es.onerror=()=>{ try{es.close();}catch{} window.__supportSSE=null; setTimeout(startSSE,2000); };
+    if (SSE_STALE_TIMER) clearInterval(SSE_STALE_TIMER);
+    SSE_STALE_TIMER=setInterval(async()=>{ const staleFor=Date.now()-LAST_SSE_AT; const open=panel?.classList.contains('open'); if(open && staleFor>8000){ try{ const headers = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {}; const js=await fetch('/api/support/history',{credentials:'include',cache:'no-store',headers}).then(r=>r.json()); if(js?.ok) renderHistory(js.data);}catch{} } },3000);
+    document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'){ const stale=Date.now()-LAST_SSE_AT; if(stale>8000){ try{window.__supportSSE?.close();}catch{} window.__supportSSE=null; startSSE(); } }});
+    window.addEventListener('pagehide',()=>{ try{es.close();}catch{} window.__supportSSE=null; });
+  }catch{ setTimeout(startSSE,2000); }
+}
+
+/* ===== orders / checkout ===== */
+function openOrders(){ ordersModal.classList.add('open'); refreshOrders(); }
+function closeOrders(){ ordersModal.classList.remove('open'); }
+function statusClass(v){
+  const s=String(v||'').toLowerCase();
+  if (s.includes('await')) return 'status-awaiting_payment';
+  if (s.includes('paid')||s.includes('оплач')) return 'status-paid';
+  if (s.includes('ship')||s.includes('курьер')) return 'status-shipped';
+  if (s.includes('deliver')||s.includes('достав')) return 'status-delivered';
+  if (s.includes('cancel')||s.includes('отмен')||s.includes('refund')) return 'status-cancelled';
+  return '';
+}
+function renderOrders(list){
+  const wrap=document.getElementById('ordersWrap');
+  wrap.innerHTML=''; if(!Array.isArray(list)||!list.length){ wrap.innerHTML='<div class="small">Заказов пока нет.</div>'; return; }
+  list.forEach(o=>{
+    const where=[o.city||'',o.address||''].map(s=>String(s).trim()).filter(Boolean).join(', ');
+    const d=document.createElement('div'); d.className='order'; d.setAttribute('data-order-id',o.order_id||'');
+    const items=o.cart||{}; const lines=Object.keys(items).map(k=>`• ${k} × ${items[k]}`).join('\n'); const st=String(o.status||'');
+    d.innerHTML=`<div><b>${o.order_id}</b> · <span class="status ${statusClass(st)}">${st}</span></div>${where?`<div class="small">${where}</div>`:''}${lines?`<pre class="small" style="white-space:pre-wrap;margin:6px 0 0">${lines}</pre>`:''}<div class="small" style="margin-top:6px">Сумма: ${(o.total_sum||0).toLocaleString('ru-RU')} ${o.currency||CURRENCY}</div>`;
+    wrap.appendChild(d);
+  });
+}
+function refreshOrders(){
+  const wrap=document.getElementById('ordersWrap'); wrap.textContent='Загрузка…';
+  const headers = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {};
+  fetch('/api/orders',{credentials:'include',cache:'no-store',headers}).then(r=>r.json()).then(js=>{ if(js.ok) renderOrders(js.data); else wrap.textContent='Не удалось загрузить заказы'; }).catch(()=>{ wrap.textContent='Ошибка запроса'; });
+}
+function updateOrderStatus(orderId,status){ const el=document.querySelector(`[data-order-id="${orderId}"] .status`); if(el){ el.textContent=status; el.className='status '+statusClass(status); } }
+
+let LAST_ORDER_ID=null;
+function openCheckout(){ checkoutModal.classList.add('open'); clearCheckoutErrors(); renderCartList(); }
+function closeCheckout(){ checkoutModal.classList.remove('open'); document.getElementById('payArea').style.display='none'; const rc=document.getElementById('rcpt'); if(rc) rc.value=''; }
+function clearCheckoutErrors(){ ['city','phone','address'].forEach(id=>{ const el=document.getElementById(id); if(el) el.classList.remove('err'); }); const mw=document.getElementById('missingWarn'); if(mw){mw.style.display='none'; mw.textContent='';} const rw=document.getElementById('rulesWarn'); if(rw){rw.style.display='none'; rw.textContent='';} }
+function renderCartList(){ const box=document.getElementById('cartList'); const keys=Object.keys(CART||{}); if(!keys.length){ box.innerHTML='<div class="small">Корзина пуста.</div>'; return; } const lines=keys.map(k=>`• ${k} × ${CART[k]}`).join('<br/>'); box.innerHTML=`<div class="small">В корзине:</div><div class="small" style="margin-top:4px">${lines}</div>`; }
+function renderPayUI(card,orderId){ LAST_CARD_PLAIN=String(card||'').trim(); document.getElementById('payCard').textContent = LAST_CARD_PLAIN?LAST_CARD_PLAIN.replace(/(\d{4})(?=\d)/g,'$1 '):'—'; document.getElementById('payCode').textContent = orderId||'—'; document.getElementById('payUX').style.display='block'; }
+async function copyText(t){ try{ await navigator.clipboard.writeText(String(t)); toast('Скопировано'); }catch{ toast('Не удалось скопировать'); } }
+function copyCard(){ copyText(LAST_CARD_PLAIN||''); }
+function copyCode(){ copyText(LAST_ORDER_ID||''); }
+
+async function doCheckout(){
+  if (isCheckoutBusy) return; isCheckoutBusy=true;
+  clearCheckoutErrors(); const btn=document.getElementById('btnCheckout'); const prev=btn.textContent; btn.disabled=true; btn.textContent='Оформляем…';
+  try{
+    if (!Object.keys(CART||{}).length){ toast('Корзина пуста'); return; }
+    const city=(document.getElementById('city')||{}).value?.trim()||'';
+    const address=(document.getElementById('address')||{}).value?.trim()||'';
+    const phone=(document.getElementById('phone')||{}).value?.trim()||'';
+    let js1={}; try{
+      const headers = TG_UID ? {'Content-Type':'application/json','X-Telegram-User-Id': String(TG_UID)} : {'Content-Type':'application/json'};
+      js1 = await fetch('/api/rules',{method:'POST',headers,body:JSON.stringify({cart:CART,city})}).then(r=>r.json());
+    }catch{}
+    if(!(js1 && js1.ok && js1.data?.ok_snus && js1.data?.ok_city)){
+      const warn=[js1?.data?.warn_snus, js1?.data?.warn_city].filter(Boolean).join('\n') || 'Проверьте правила';
+      const el=document.getElementById('rulesWarn'); el.textContent=warn; el.style.display='block'; toast('Исправьте предупреждения'); return;
+    }
+    const payload={cart:CART,city,address,phone,tg_user_id:TG_UID};
+    const headers = TG_UID ? {'Content-Type':'application/json','X-Telegram-User-Id': String(TG_UID)} : {'Content-Type':'application/json'};
+    const resp = await fetch('/api/checkout',{method:'POST',headers,body:JSON.stringify(payload)});
+    const text = await resp.text(); let data={}; try{data=JSON.parse(text);}catch{}
+    if (!resp.ok || !data?.ok){
+      const mw=document.getElementById('missingWarn');
+      if (data?.error==='missing_fields' && Array.isArray(data.missing)){
+        mw.textContent='Заполните поля: '+data.missing.map(x=>x==='city'?'Город':x==='phone'?'Телефон':'Адрес доставки').join(', ');
+        mw.style.display='block'; data.missing.forEach(k=>{ const el=document.getElementById(k==='address'?'address':k); if(el) el.classList.add('err'); }); return;
+      }
+      if (data?.error==='rule_violation'){ const el=document.getElementById('rulesWarn'); el.textContent=data.warn||'Проверьте правила'; el.style.display='block'; return; }
+      alert(data?.error || text || 'Ошибка оформления'); return;
+    }
+    LAST_ORDER_ID = data.data.order_id;
+    document.getElementById('payText').textContent = data.data.pay_text || 'Отправьте квитанцию об оплате.';
+    document.getElementById('payArea').style.display='block';
+    const card=(data?.data?.card)||(data?.data?.card_number)||''; const code=(data?.data?.code)||LAST_ORDER_ID; renderPayUI(card,code);
+    CART={}; saveCart(); updateCartCount(); renderCartList(); toast('Заказ создан: '+LAST_ORDER_ID);
+  }catch(e){ console.error('[checkout] error', e); alert('Не удалось отправить заказ. Попробуйте ещё раз.'); }
+  finally{ isCheckoutBusy=false; btn.disabled=false; btn.textContent=prev; }
+}
+function sendReceipt(){
+  const f=document.getElementById('rcpt').files[0];
+  if(!f){ toast('Выберите файл'); return; }
+  const info=document.getElementById('rcptInfo');
+  if (f) info.textContent = `Файл: ${f.name} (${Math.ceil(f.size/1024)} КБ)`;
+  if(!LAST_ORDER_ID){ toast('Нет ID заказа'); return; }
+  const fd=new FormData(); fd.append('order_id',LAST_ORDER_ID); fd.append('file',f);
+  fetch('/api/receipt',{method:'POST',body:fd,headers: TG_UID?{'X-Telegram-User-Id': String(TG_UID)}:{}})
+    .then(r=>r.json()).then(js=>{ info.textContent = js.ok ? 'Квитанция отправлена админам' : 'Не удалось отправить'; toast(js.ok?'Квитанция отправлена':'Не удалось отправить'); })
+    .catch(()=>toast('Ошибка отправки'));
+}
+
+/* ===== init ===== */
+function renderCartCountAtStart(){ loadCart(); updateCartCount(); }
+async function bindSession(){
+  const url = TG_UID ? `/api/session?tg=${encodeURIComponent(String(TG_UID))}` : `/api/session`;
+  const res = await fetch(url,{method:'GET',credentials:'include'}).then(r=>r.json()).catch(()=>({ok:false}));
+  const data = res?.data || {};
+  const sid  = data?.sid || null;
+  if (sid){
+    const maxAge = 60*60*24*180;
+    document.cookie = `sid=${encodeURIComponent(sid)}; Path=/; Max-Age=${maxAge}; SameSite=None; Secure`;
+  }
+  return {sid: sid, tg_user_id: (data?.tg_user_id ?? TG_UID ?? null)};
+}
+async function init(){
+  renderCartCountAtStart(); updateSortLabel();
+
+  if (window.Telegram?.WebApp){ try{Telegram.WebApp.ready();}catch{} try{Telegram.WebApp.expand();}catch{} }
+
+  const sess = await bindSession().catch(()=>null);
+  if (sess){ if(!SID&&sess.sid) SID=sess.sid; if(!TG_UID&&sess.tg_user_id) TG_UID=Number(sess.tg_user_id); }
+
+  const catHeaders = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {};
+  const js = await fetch('/api/catalog', {credentials:'include', cache:'no-store', headers:catHeaders}).then(r=>r.json()).catch(()=>null);
+  if(!js || !js.ok){ toast('Ошибка каталога'); return; }
+  CATALOG  = (js.data && js.data.assortments) || {};
+  CURRENCY = (js.data && js.data.currency)    || '₸';
+  curEl.textContent = CURRENCY;
+
+  try{
+    const headers = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {};
+    const jsH = await fetch('/api/support/history', { credentials: 'include', cache:'no-store', headers }).then(r=>r.json());
+    if (jsH?.ok && Array.isArray(jsH.data)) renderHistory(jsH.data);
+  }catch{}
+
+  buildSideAccordion();
+  showOnlyRecs();
+  startSSE();
+}
+document.addEventListener('DOMContentLoaded', ()=>{ init().catch(e=>{ console.error(e); toast('Ошибка инициализации'); }); });
+
+/* ===== Quick View ===== */
+function openQuickView(it){
+  document.getElementById('qvName').textContent = it.name||'';
+  document.getElementById('qvDesc').textContent = it.desc||'';
+  document.getElementById('qvPrice').textContent = `${(+it.price||0).toLocaleString('ru-RU')} ${CURRENCY}`;
+  document.getElementById('qvImg').src = it.photo || '';
+  const addBtn=document.getElementById('qvAddBtn');
+  addBtn.onclick=()=>{ CART[it.name]=(CART[it.name]||0)+1; saveCart(); updateCartCount(); renderCartList(); toast('Добавлено в корзину'); };
+  document.getElementById('qvModal').classList.add('open');
+}
+function closeQuickView(){ document.getElementById('qvModal').classList.remove('open'); }
+
+/* ===== Orders helpers ===== */
+function clearOrders(){ fetch('/api/orders/clear',{method:'POST',credentials:'include',headers:Object.assign({'Content-Type':'application/json'}, TG_UID?{'X-Telegram-User-Id': String(TG_UID)}:{})})
+  .then(async r=>{ let js={}; if(r.status!==204){ try{js=await r.json();}catch{} } return {ok:r.ok && (js.ok??true)};})
+  .then(res=>{ if(res.ok){ toast('История скрыта'); refreshOrders(); } else toast('Не удалось очистить историю'); })
+  .catch(()=>toast('Ошибка')); }
+function checkStatus(){
+  const idInput=document.getElementById('statusInput'); const view=document.getElementById('statusView');
+  const orderId=(idInput?.value||'').trim(); if(!orderId){ toast('Введите номер заказа'); return; }
+  view.innerHTML='<div class="small">Проверяем…</div>';
+  const headers = TG_UID ? {'X-Telegram-User-Id': String(TG_UID)} : {};
+  fetch(`/api/status?order_id=${encodeURIComponent(orderId)}`,{credentials:'include',headers})
+    .then(r=>r.json()).then(js=>{
+      if(!(js?.ok && js?.data)){ view.innerHTML='<div class="small warn">Заказ не найден</div>'; return; }
+      const o=js.data; const sum=(o.total_sum||0).toLocaleString('ru-RU'); const cur=o.currency||CURRENCY;
+      const where=[o.city,o.address].filter(Boolean).join(', '); const st=String(o.status||'');
+      view.innerHTML=`<b>${o.order_id}</b> — <span class="status ${statusClass(st)}">${st}</span><div class="small">Сумма: ${sum} ${cur}</div>${where?`<div class="small">${where}</div>`:''}`;
+    }).catch(()=>{ view.innerHTML='<div class="small warn">Ошибка проверки статуса</div>'; });
+}
+</script>
+
+<!-- компактный ранний вызов /api/session без переопределения fetch -->
+<script>
+(async function bootstrapSessionEarly(){
+  try {
+    const q = (window.TG_UID ? `?tg=${encodeURIComponent(String(window.TG_UID))}` : '');
+    await fetch(`/api/session${q}`, { credentials: 'include' });
+  } catch {}
+})();
+</script>
+
+</body>
+</html>
